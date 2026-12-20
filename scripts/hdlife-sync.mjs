@@ -70,7 +70,8 @@ for (const p of posts) {
   const fm = ['---', 'layout: post', `title: ${JSON.stringify(title)}`, `date: ${p.date}${time ? ` ${time[1]}:00 ${time[2].replace(':', '')}` : ''}`,
     // ponytail: no description/image front matter, Hydejack would repeat the first paragraph and photo above the post
     `categories: [${[...new Set(cats)].join(', ')}]`, ...(tags.length ? [`tags: [${tags.join(', ')}]`] : []), `hdlife_id: ${p.id}`, '---', '']
-  const file = ours.get(p.id) ?? `${p.date}-${slugify(title)}.md` // keep the first file name, so the URL never changes
+  let file = ours.get(p.id) ?? `${p.date}-${slugify(title)}.md` // keep the first file name, so the URL never changes
+  if (!ours.has(p.id) && (keepFiles.has(file) || existsSync(`_posts/${file}`))) file = file.replace(/\.md$/, `-${p.id}.md`) // same title, same day
   // Front matter is written once; later syncs only update the title and the post, so hand-tuned tags, image or date stay.
   const old = /^---\n([\s\S]*?)\n---\n/.exec(await readFile(`_posts/${file}`, 'utf8').catch(() => ''))?.[1]
   const front = old ? ['---', old.replace(/^title: .*$/m, `title: ${JSON.stringify(title)}`), '---', ''] : fm
