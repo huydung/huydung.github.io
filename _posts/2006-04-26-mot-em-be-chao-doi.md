@@ -1,0 +1,26 @@
+---
+layout: post
+title: "Mot em be chao doi."
+date: 2006-04-26 01:27:00 +0700
+categories: [yahoo360]
+tags: [yahoo360]
+hdlife_id: y3604914c1
+---
+
+Hôm nay đi nhiều quá! Suốt từ sáng đến 9h tối rong ruổi ngoài đường và ở trường, đến 9h30 lại nghe thông tin sốt dẻo là chị họ mình sinh em bé ==> vào viện thăm ngay lập tức.
+Chị ý hơn mình có 7, 8 tuổi chứ mấy. Ngày trước hai chị em nói chuyên với nhau rõ nhiều, cũng hợp tính ra phết. Bao nhiêu chuyện tình củm học hành lôi hết ra ạ. Khổ cái trông chị không cao nên mình chẳng thấy chị lớn hơn mình là bao, đi bên cạnh như đi với bạn, tức là cũng trẻ trung. Ai dè chỉ sau khi lấy chồng một thời gian, có em bé, lạy chúa tôi, trông ... không nỡ diễn tả. Nghĩ thương cho thân phận các bạn gái (!), thôi bi giờ còn tuổi xuân (!) thì cố mà vui chơi đòng đưa hoạt động máu vào nhiệt tình đi, sau này rùi khổ không biết đường nào mà kể!!! Đấy không phải là do bất công xã hội mà đấy là do ông trời định đoạt. Làm mẹ là một niềm hạnh phúc mà người ta có thể sẵn sàng đánh đổi tất cả kể cả danh dự để được một lần làm tròn thiên chức ấy mà không ai có quyền phê phán họ, nhưng quả thực bản thân niềm hạnh phúc đấy cũng đã hàm chứa quá nhiều sự hy sinh và chịu đựng rồi chứ chưa nói đến tác động bên ngoài. Giá mà có cách nào đó để tất cả những người con có thể thấy được những tháng ngày mình còn bé xíu, được như vậy thì chắc số những nhà dưỡng lão lạnh lẽo và buồn bã sẽ ít đi nhiều ... Chắc chắn bạn đã không ít lần được nghe cô chú hay họ hàng hay bố mẹ ... mắng yêu mình: Ngày xưa chú/cô bế mày suốt mà bây giờ mày chẳng nói chuyện với chú/cô câu nào..., từa tựa thế, cảm giác thế nào? Khó chịu, nhỉ? Kể lể! Ngày xưa là ngày xưa! Ừ thôi, bây giờ khó chịu cũng được, sau này những tình cảm và sự vất vả của mình đối với con cháu của mình cũng coi như là để bù đắp lại cho cuộc sống, cho đi đúng những cái mình vốn đã nhận được như một lẽ "đương nhiên"...
+     Nhìn con bé con, lại thấy làm trẻ con thật khổ. Làm trẻ-con-con-người là khổ nhất. Một con gà con, con bê, con nghé, con gì gì đi chăng nữa thì cũng sớm được tự lập hơn con người (nhưng cũng nhiều con chết sớm hơn con người, he he). Khi mới sinh anh chẳng có cái quyền ngay cả quyết định cho chính mình khi nào ăn khi nào ngủ khi nào chơi nữa. Anh chỉ có tiếng khóc. Anh chỉ biết khóc dù biết thừa rằng trong số hàng chục người thân đang nghe tiếng khóc của anh may ra thì có được một phần ba hiểu được anh đang thực sự muốn gì. Tưởng tượng đi, bây giờ đang muốn bú tí mẹ mà người ta cứ ôm ấp lấy anh để à ơi ngủ đi cháu ngoan thì anh có chịu được không? Thật đáng sợ nhất là bây giờ ngày càng có quá nhiều người trẻ máy móc một cách có thể nói là tàn nhẫn. Họ không hiểu được thực tế vẫn là quan trọng nhất, lý thuyết gì thì cũng chỉ góp phần nào mà thôi. Họ không hiểu rằng anh chỉ có nhu cầu sữa ít hơn người khác mà cứ 30cc tống vào đến khi anh trớ ra thì lại bảo thằng này bụng dạ yếu rồi lôi anh đi bệnh viện. Họ cứ lý luận thủy đậu thì phải kiêng nước kiêng gió để anh người nóng bừng bừng bẩn thỉu rồi nhiễm trùng lúc nào không hay. (Hồi bị bệnh đó tui còn đi đánh cầu lông, đến giờ vẫn sống sót) Đến như cái cô gần nhà tui có em bé kém con em tui mấy tháng chuyên trị có cái trò khi cho con bé ăn nếu nó nôn hay trớ ra thì hứng lại rồi bắt nó ăn hết nốt chỗ ấy thì tôi hoàn toàn bó tay luôn!!!! Lý luận của cô tôi không nhớ, hình như có một thằng bác sĩ chết tiệt nào đó bảo cô ấy như thế, và sự thật là con bé ấy béo hơn con em tôi, nên cũng chẳng dám góp ý gì sất. Chỉ thấy thương con bé.
+       Nghĩ cũng hay. Khi người ta mới sinh, ai cũng như ai, bé xíu, đỏ hỏn. Đến khi lớn lên kẻ thì thành vĩ nhân người thì đi ăn cướp. Cũng là lẽ thường. Nhưng điều ấy nói lên tầm quan trọng của những đứa bé trong xã hội: Chúng đem đến niềm hy vọng, bến yêu thương cho tất cả mọi người không cần biết hoàn cảnh thực tế của họ thế nào. Một tiếng khóc của Vô Kỵ có thể cảm hóa một kẻ hoang dại (lúc đó) như Tạ Tốn. Một câu hát ngô nghê của bất kỳ đứa bé nào sẽ làm niềm vui bất tận cho cha mẹ khi nghĩ tới tương lai của một ca sĩ thành danh. Một đứa bé ngoan sẽ là tất cả những gì người lao công khó nhọc ngoài qua cần để có được hạnh phúc. Dù có thế nào, có muốn hay không, có xứng đáng hay không, có sung túc hay không, những người con vẫn luôn mang trong mình một tài sản lớn là hết thảy những hy vọng và niềm tin của cha mẹ và xã hội. Thật là một trách nhiệm to. Một trách nhiệm rất to.
+      Quên, em bé tên là Khánh Chi. Tên đẹp, nhỉ. Hôm nay mình không được bế nó mấy (có 30 giây, hic hic) dù mình rất thích ôm ấp trẻ con (trẻ con hẳn ế, chứ cái bọn 5, 6 tuổi thì lạy chúa tôi!!!), hơi tiếc. Thế là mình đã được gọi là chú rồi đấy. Không bít đến bao giờ thì được gọi là ... bố đây! À, hình như mình được gọi như thế nhiều rồi ý chứ, đúng rồi, được gọi như thế nhiều rùi, tự hào quá!!! :)
+
+**Bình luận (2)**
+
+> **MinhDuc** · 26/04/2006 05:01
+> thang dien nay` viet blog nao cung dai ko the ta.
+> tao chua doc het dau moi den cho gi` gi` ma` cac ban gai kho ay'
+> ^\_^
+
+> **Zorro** · 26/04/2006 05:48
+> Đoc. thì đoc. hêt'.Triêt' lý quá đó
+> --->Băt' đâu` thây' ho\*i quá đà rôi`.
+> Nhu\*ng niêm` vui khi chào đon' 1 sinh linh ra đo\*i` thì đúng là vui thiêt.Each baby is an angel whose wings're broken :D
