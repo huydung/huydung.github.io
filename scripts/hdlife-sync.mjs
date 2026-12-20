@@ -18,6 +18,21 @@ const slugify = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60).replace(/-$/, '') || 'post'
 const plain = t => t.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`>#]+/g, '').replace(/\s+/g, ' ').trim()
 const VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹáàãéèíìóòõúùũýỳ]/i
+// ponytail: keyword topics; a post's Topic/Role refs in hdlife add more. Score = title hits x3 + body hits, 3 or more wins.
+const TOPICS = {
+  leadership: /leader|lãnh đạo|manager|management|quản lý|thegoodmgr|one-on-one|feedback|delegat|team/gi,
+  career: /career|sự nghiệp|phỏng vấn|interview|employee|thăng tiến|promotion|job\b|nghề nghiệp/gi,
+  peopledev: /coaching|coach\b|mentor|training|đào tạo|grow model|teach at work/gi,
+  skills: /presentation|thuyết trình|communicat|giao tiếp|problem|kỹ năng|skill|critical thinking/gi,
+  education: /education|giáo dục|e-?learning|bloom|addie|teaching|giảng dạy|learning design|understanding by design/gi,
+  parenting: /parent|bố mẹ|cha mẹ|con trai|con gái|my son|my daughter|kids?\b|children|trẻ con/gi,
+  visual: /daily ?drawing|sketch|visual|chart|biểu đồ|infographic|stick figure/gi,
+  pmp: /\bpmp\b|project management|quản lý dự án|agile|scrum/gi,
+}
+function topics(title, body) {
+  const hits = Object.entries(TOPICS).filter(([, re]) => (title.match(re)?.length ?? 0) * 3 + (body.match(re)?.length ?? 0) >= 3).map(([k]) => k)
+  return hits.length ? hits : ['life']
+}
 const featured = (await readdir('_featured_categories')).map(f => f.replace(/\.md$/, ''))
 
 const files = await readdir('_posts')
@@ -33,7 +48,7 @@ let wrote = 0
 for (const p of posts) {
   if (handDates.has(p.date)) { skipped.push(p.date); continue } // ponytail: a hand-copied post that day = assume it's this one
   const lines = p.md.split('\n'), head = /^#+\s+(.*)/.exec(lines[0] ?? '')
-  const title = head ? head[1].trim() : plain(lines.find(l => l.trim()) ?? '').slice(0, 80)
+  const title = head ? head[1].trim() : [...plain(lines.find(l => l.trim()) ?? '')].slice(0, 80).join('')
   let body = (head ? lines.slice(1) : lines).join('\n').trim().replace(/\[\[(?:[^\]|]*\/)?([^\]|]+)\]\]/g, '$1')
   const imgs = [...body.matchAll(/\]\((Attachments\/[^)\s]+)\)/g)].map(m => m[1])
   for (const src of imgs) {
@@ -43,13 +58,15 @@ for (const p of posts) {
     body = body.split(`](${src})`).join(`](/${dest})`)
   }
   if (/{[{%]/.test(body)) body = `{% raw %}\n${body}\n{% endraw %}`
-  const cats = [VI.test(title + body) ? 'vietnamese' : 'english',
-    ...p.refs.map(r => r.split('/').pop().toLowerCase()).filter(c => featured.includes(c))]
-  const desc = plain(body.split(/\n\s*\n/).find(x => plain(x).length > 40) ?? '').slice(0, 200)
+  const src = (p.published ?? '').split(',').filter(x => x && x !== 'huydungcom' && x !== 'web')
+  const cats = src.includes('yahoo360') ? ['yahoo360'] // the 2006-2009 diary blog keeps its own shelf
+    : [VI.test(title + body) ? 'vietnamese' : 'english', ...topics(title, body)]
+  cats.push(...p.refs.map(r => r.split('/').pop().toLowerCase()).filter(c => featured.includes(c)))
+  const tags = [...src, ...(/^(daily ?drawing|dd#|sn#)/i.test(title) ? ['daily-drawing', 'sketchnote'] : [])]
   const time = /T(\d\d:\d\d)(.*)$/.exec(p.created)
   const fm = ['---', 'layout: post', `title: ${JSON.stringify(title)}`, `date: ${p.date}${time ? ` ${time[1]}:00 ${time[2].replace(':', '')}` : ''}`,
-    ...(desc ? [`description: ${JSON.stringify(desc)}`] : []), ...(imgs[0] ? ['image:', `  path: /${IMG}/${imgs[0].split('/').pop()}`] : []),
-    `categories: [${[...new Set(cats)].join(', ')}]`, `hdlife_id: ${p.id}`, '---', '']
+    // ponytail: no description/image front matter, Hydejack would repeat the first paragraph and photo above the post
+    `categories: [${[...new Set(cats)].join(', ')}]`, ...(tags.length ? [`tags: [${tags.join(', ')}]`] : []), `hdlife_id: ${p.id}`, '---', '']
   const file = ours.get(p.id) ?? `${p.date}-${slugify(title)}.md` // keep the first file name, so the URL never changes
   const text = fm.join('\n') + '\n' + body + '\n'
   keepFiles.add(file)
