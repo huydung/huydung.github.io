@@ -4,6 +4,7 @@ title: "Run Away from anyone who tell you Management is Bad, and Leadership is G
 date: 2022-05-05
 categories: [english, leadership]
 image: no
+hdlife_id: blg441e2b
 ---
 
 Few things annoy me - a senior manager who manages dozens of other managers - as much as the memes, articles, or even training material that list Management on one side and Leadership on the other side, pointing out why being a Leader is better.

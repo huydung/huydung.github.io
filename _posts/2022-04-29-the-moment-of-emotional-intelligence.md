@@ -4,6 +4,7 @@ title: The moment of emotional intelligence
 categories: [english, leadership]
 tags: [leadership, emotional intelligence, self-awareness, personal growth]
 date: 2022-04-29
+hdlife_id: blga9e0ce
 ---
 
 Jack joined the meeting not feeling great.

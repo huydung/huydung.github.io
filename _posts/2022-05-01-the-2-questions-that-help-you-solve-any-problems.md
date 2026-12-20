@@ -4,6 +4,7 @@ title: The 2 questions that help you solve any problems
 categories: [english, skills]
 tags: [problem solving, critical thinking, communication, leadership]
 date: 2022-05-01
+hdlife_id: blg32bf3a
 ---
 
 Although problems come to us in millions of different forms and levels, we can handle most of them much more effectively with the same 2 critical questions.

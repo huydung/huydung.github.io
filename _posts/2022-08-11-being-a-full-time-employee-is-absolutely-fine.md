@@ -3,6 +3,7 @@ layout: post
 title: Being a full-time employee is absolutely fine
 categories: [english, career]
 date: 2022-08-11
+hdlife_id: blgd6c7f6
 ---
 
 > Am I a failure being in a full-time job?

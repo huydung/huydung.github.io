@@ -4,6 +4,7 @@ title: "How to Give Great Feedback that Encourages Effective Future Behaviors (F
 date: 2022-05-07
 categories: [english, skills, leadership]
 image: no
+hdlife_id: blgc6f58b
 ---
 
 True feedback is [a gift of improvement]({% post_url 2022-05-06-fear-giving-and-receiving-feedback %}) that you give someone.

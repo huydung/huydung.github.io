@@ -4,6 +4,7 @@ title: Do you want to be a manager?
 categories: [english, leadership]
 tags: [leadership, management, career]
 date: 2022-04-25
+hdlife_id: blgbf9888
 ---
 
 You were a great problem solver, you delivered great results at work, and you even helped other juniors get up to speed quickly. You got noticed, and your boss rewards you with a promotion offer to become a Team Leader. You will instantly see:

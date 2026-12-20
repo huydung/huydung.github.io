@@ -8,6 +8,7 @@ image:
 categories: [vietnamese, education]
 tags: [parenting, education, teaching, kids, ai, learning-how-to-learn]
 date: 2026-11-17
+hdlife_id: hd25dfca
 ---
 
 Được giao chủ đề "Ứng dụng công nghệ trong học tập". Người dạy lại phản-đối việc dùng công nghệ và AI trong học tập ở phổ thông. Thế thì dạy kiểu gì????

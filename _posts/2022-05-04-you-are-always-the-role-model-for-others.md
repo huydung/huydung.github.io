@@ -4,6 +4,7 @@ title: "You are always the role model for others. Let's do it more effectively w
 date: 2022-05-04
 categories: [english, leadership, life]
 image: no
+hdlife_id: blgb2cfa7
 ---
 
 Leading by example is neither a choice nor a style. It is inevitable.

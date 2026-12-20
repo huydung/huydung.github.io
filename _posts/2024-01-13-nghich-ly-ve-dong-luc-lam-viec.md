@@ -4,6 +4,7 @@ title: Nghịch-lý về Động-lực Làm việc
 categories: [vietnamese, leadership]
 tags: [motivation, intrinsic-motivation, management, dan-pink, ramp, autonomy, mastery, purpose]
 date: 2024-01-13
+hdlife_id: blgdcf0f0
 ---
 
 > Sự lệch-tông đáng buồn giữa Khoa học và Doanh nghiệp

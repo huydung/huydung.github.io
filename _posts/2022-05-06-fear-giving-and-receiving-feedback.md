@@ -4,6 +4,7 @@ title: "Fear giving and receiving Feedback? You may misunderstood its core meani
 date: 2022-05-06
 categories: [english, skills, leadership]
 image: no
+hdlife_id: blgbde1bd
 ---
 
 Are the thoughts of giving feedback to team members or receiving feedback from your boss make you feel uneasy, frustrated, or even terrified?

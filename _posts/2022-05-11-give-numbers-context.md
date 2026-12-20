@@ -4,6 +4,7 @@ title: Numbers alone are meaningless. Here is how to communicate them effectivel
 date: 2022-05-11
 categories: [english, skills]
 image: no
+hdlife_id: blg8ab0e4
 ---
 
 As a logical, rational thinker, you may think data, statistics, and raw numbers are the most critical part of your message.

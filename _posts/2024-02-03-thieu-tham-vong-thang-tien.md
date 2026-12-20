@@ -4,6 +4,7 @@ title: Thiếu Tham-vọng Thăng tiến
 categories: [vietnamese, life, career]
 tags: [career, motivation, values, growth, self-improvement]
 date: 2024-02-03
+hdlife_id: hdebdb91
 ---
 
 > "Đôi khi em thấy mình không có quá nhiều tham vọng thăng tiến. Tự em biết là nếu thiếu tham vọng sẽ có thể dẫn tới thiếu động lực và rồi vì thiếu động lực nên chất lượng công việc có thể sẽ không được tối đa. Cũng do thiếu tham vọng + động lực nên việc em tự đặt mục tiêu cho bản thân mình cũng gặp một chút khó khăn. Em nên thay đổi thế nào hay có nên thay đổi hay không?"

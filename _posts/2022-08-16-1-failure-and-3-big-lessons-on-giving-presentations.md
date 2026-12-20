@@ -3,6 +3,7 @@ layout: post
 title: 1 failure and 3 big lessons on giving presentations
 categories: [english, skills]
 date: 2022-08-16
+hdlife_id: blgc3a060
 ---
 
 In the summer of 2008, I had my biggest fail in a presentation.

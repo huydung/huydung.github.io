@@ -8,6 +8,7 @@ image:
 categories: [vietnamese, education]
 tags: [parenting, education, teaching, kids]
 date: 2026-11-09
+hdlife_id: hdb5e5bc
 ---
 
 Dạy người lớn 23+ thì mình quen rồi. Dạy các bạn 7 tuổi thì... ôi nó KHÁC lắm luôn. Đau đầu, mà là đau đầu một cách rất đáng yêu.

@@ -57,7 +57,10 @@ for (const p of posts) {
     if (!existsSync(dest)) await writeFile(dest, Buffer.from(await (await get('/vault/' + src)).arrayBuffer()))
     body = body.split(`](${src})`).join(`](/${dest})`)
   }
-  if (/{[{%]/.test(body)) body = `{% raw %}\n${body}\n{% endraw %}`
+  const raw = /{[{%]/.test(body)
+  if (raw) body = `{% raw %}\n${body}\n{% endraw %}`
+  body = body.replace(/^<?https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]+)>?$/gm, // a video link on its own line plays inline
+    (_, id) => (raw ? '{% endraw %}' : '') + `{% include youtube.html id="${id}" %}` + (raw ? '{% raw %}' : ''))
   const src = (p.published ?? '').split(',').filter(x => x && x !== 'huydungcom' && x !== 'web')
   const cats = src.includes('yahoo360') ? ['yahoo360'] // the 2006-2009 diary blog keeps its own shelf
     : [VI.test(title + body) ? 'vietnamese' : 'english', ...topics(title, body)]
@@ -68,7 +71,10 @@ for (const p of posts) {
     // ponytail: no description/image front matter, Hydejack would repeat the first paragraph and photo above the post
     `categories: [${[...new Set(cats)].join(', ')}]`, ...(tags.length ? [`tags: [${tags.join(', ')}]`] : []), `hdlife_id: ${p.id}`, '---', '']
   const file = ours.get(p.id) ?? `${p.date}-${slugify(title)}.md` // keep the first file name, so the URL never changes
-  const text = fm.join('\n') + '\n' + body + '\n'
+  // Front matter is written once; later syncs only update the title and the post, so hand-tuned tags, image or date stay.
+  const old = /^---\n([\s\S]*?)\n---\n/.exec(await readFile(`_posts/${file}`, 'utf8').catch(() => ''))?.[1]
+  const front = old ? ['---', old.replace(/^title: .*$/m, `title: ${JSON.stringify(title)}`), '---', ''] : fm
+  const text = front.join('\n') + '\n' + body + '\n'
   keepFiles.add(file)
   if ((await readFile(`_posts/${file}`, 'utf8').catch(() => '')) !== text) { await writeFile(`_posts/${file}`, text); wrote++ }
 }

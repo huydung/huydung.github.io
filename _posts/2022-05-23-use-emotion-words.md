@@ -4,6 +4,7 @@ title: One Simple Change in Communication to Be A More Human and Effective Leade
 date: 2022-05-23
 categories: [english, skills, leadership]
 image: no
+hdlife_id: blg061c81
 ---
 
 Earlier this year, I learned that my biggest Saboteur is Hyper-Rational - with an *“Intense and exclusive focus on the rational processing of everything, including relationships. Can be perceived as cold, distant, and intellectually arrogant.”* In short, I am more of a Robot than a Human.

@@ -3,6 +3,7 @@ layout: post
 title: The 5Cs that make a Dream Employee
 categories: [english, career, peopledev]
 date: 2022-08-12
+hdlife_id: blge6e6a6
 ---
 
 Dream Employees are easy to spot but tricky to emulate.

@@ -3,6 +3,7 @@ layout: post
 title: Parenting is SIMPLE
 categories: [english, life]
 date: 2022-05-01
+hdlife_id: blge3eba3
 ---
 
 There are so many methods, techniques, and advice contradicting each others on parenting.
