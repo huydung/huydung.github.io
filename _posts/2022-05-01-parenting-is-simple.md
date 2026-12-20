@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Parenting is SIMPLE
+title: "Parenting is SIMPLE"
 categories: [english, life]
 date: 2022-05-01
 hdlife_id: blge3eba3

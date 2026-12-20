@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Do you want to be a manager?
+title: "Do you want to be a manager?"
 categories: [english, leadership]
 tags: [leadership, management, career]
 date: 2022-04-25

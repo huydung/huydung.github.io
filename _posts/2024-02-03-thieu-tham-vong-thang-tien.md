@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Thiếu Tham-vọng Thăng tiến
+title: "Thiếu Tham-vọng Thăng tiến"
 categories: [vietnamese, life, career]
 tags: [career, motivation, values, growth, self-improvement]
 date: 2024-02-03

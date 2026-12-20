@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Being a full-time employee is absolutely fine
+title: "Being a full-time employee is absolutely fine"
 categories: [english, career]
 date: 2022-08-11
 hdlife_id: blgd6c7f6
@@ -48,4 +48,4 @@ A decent human being who gets things done, collaborates well, is fulfilled, and 
 
 > Remember, "We are what we repeatedly do. Excellence, then, is not an act, but a habit". You simply can not be a decent, respectable, fruitful human being if you spend half of your waking hour slacking off at work.
 
-So, what exactly is a Dream Employee? [Find it out here]({% post_url 2022-08-12-the-5cs-that-make-a-dream-employee %}).
+So, what exactly is a Dream Employee? [Find it out here](https://huydung.com/blog/2022-the-5cs-that-make-a-dream-employee/).

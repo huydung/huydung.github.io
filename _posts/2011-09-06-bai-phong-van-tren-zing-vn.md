@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Bài phỏng vấn trên zing.vn
+title: "Bài phỏng vấn trên zing.vn"
 image:
   path: /assets/img/posts/2011-interview-featured.jpg
 categories: [vietnamese, personal]

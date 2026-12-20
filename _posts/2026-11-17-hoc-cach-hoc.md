@@ -23,7 +23,7 @@ Lý do thứ hai: chủ đề các bạn "đặt hàng" là "Ứng dụng công 
 
 Thế là ổng bẻ lái. Chủ đề mới là **"Học cách học"** nói chung, dựa trên trải nghiệm cá nhân và cuốn *Learning How to Learn for Kids and Teens* (Barbara Oakley, Terrence Sejnowski và Alistair McConville).
 
-![Học cách học: Hết bài, Nhớ lâu, Hiểu kỹ](/assets/img/posts/2026-hoc-cach-hoc-03.jpg)
+![Học cách học: Hết bài, Nhớ lâu, Hiểu kỹ](/assets/img/posts/hdlife/2026-12-20-caecf78c.jpg)
 
 Nhưng bài toán mới lại xuất hiện. Làm sao để bọn trẻ chịu dành 90 phút tiếp thu một chủ đề thoáng-nghe-đã-ngán-và-khô-khan như thế?
 
@@ -44,11 +44,11 @@ Nhưng bài toán mới lại xuất hiện. Làm sao để bọn trẻ chịu d
 
 Cả buổi học là một chuyến đi qua bản đồ kho báu. Mỗi trạm là một hoạt động: khởi động, đọc hiểu, trả lời, giảng giải, bình chọn, dùng AI, làm slide, chung kết, về đích.
 
-![Bản đồ kho báu](/assets/img/posts/2026-hoc-cach-hoc-04.jpg)
+![Bản đồ kho báu](/assets/img/posts/hdlife/2026-12-20-d03cad01.jpg)
 
 Lớp chia 4 đội Red, Blue, Green, Yellow, có bảng điểm chạy suốt buổi. Trẻ con 11 tuổi có thể chán bài giảng, nhưng thua đội bên cạnh thì không chịu được :D
 
-![Bảng điểm 4 đội](/assets/img/posts/2026-hoc-cach-hoc-11.jpg)
+![Bảng điểm 4 đội](/assets/img/posts/hdlife/2026-12-20-7c708259.jpg)
 
 ---
 
@@ -56,7 +56,7 @@ Lớp chia 4 đội Red, Blue, Green, Yellow, có bảng điểm chạy suốt b
 
 **Bài học 1: Thích trước hay giỏi trước?** Nhiều người nghĩ phải thích một môn thì mới giỏi môn đó. Nhưng rất nhiều khi, thứ tự lại ngược lại: **Tập → Giỏi → Thích**. Chú chơi Clash Royale cũng vậy. Tập trước, giỏi lên, rồi mới thích. Nhiều nghệ sĩ chỉ bắt đầu đam mê môn nghệ thuật của họ sau khi bị "ép" tập lúc còn nhỏ.
 
-![Bài học 1: Thích trước hay giỏi trước?](/assets/img/posts/2026-hoc-cach-hoc-05.jpg)
+![Bài học 1: Thích trước hay giỏi trước?](/assets/img/posts/hdlife/2026-12-20-feb2d307.jpg)
 
 **Bài học 2: Chiếc thang học tập.** Leo càng cao, não càng phải làm việc nhiều, càng nhớ lâu. 4 bậc thang:
 
@@ -67,23 +67,23 @@ Lớp chia 4 đội Red, Blue, Green, Yellow, có bảng điểm chạy suốt b
 
 Mặc định, ai cũng có xu hướng chỉ học ở những bậc thấp. Nhưng việc học sẽ hiệu quả hơn rất nhiều nếu ta cố leo lên các bậc cao hơn.
 
-![Bài học 2: Chiếc thang học tập](/assets/img/posts/2026-hoc-cach-hoc-10.jpg)
+![Bài học 2: Chiếc thang học tập](/assets/img/posts/hdlife/2026-12-20-7a3f4754.jpg)
 
 Rồi tới các "hack" học tập, ví dụ **Hack 4: Luyện nhiều chỗ yếu**. Có đồng hồ đếm ngược, các đội úp thẻ xuống và nghe kỹ, vì sau đó sẽ có câu hỏi về hack này.
 
-![Hack 4: Luyện nhiều chỗ yếu](/assets/img/posts/2026-hoc-cach-hoc-06.jpg)
+![Hack 4: Luyện nhiều chỗ yếu](/assets/img/posts/hdlife/2026-12-20-e89f0c27.jpg)
 
 Và cuối cùng, phần các bạn đặt hàng: dùng AI trong học tập. Vòng xoay may mắn bốc thăm tình huống cho từng đội.
 
-![Bốc thăm tình huống](/assets/img/posts/2026-hoc-cach-hoc-07.jpg)
+![Bốc thăm tình huống](/assets/img/posts/hdlife/2026-12-20-2e90f00d.jpg)
 
-![Tình huống 1](/assets/img/posts/2026-hoc-cach-hoc-08.jpg)
+![Tình huống 1](/assets/img/posts/hdlife/2026-12-20-7d42a0fb.jpg)
 
 Câu hỏi chốt: An, Bình, Chi và Dũng đều dùng Gemini. An giải xong bài Toán, nhờ Gemini ra thêm 3 bài giống vậy để làm. Bình tự viết 5 ý chính bài Lịch sử, rồi nhờ Gemini xem còn thiếu ý nào. Chi nhờ Gemini viết hộ đoạn mở bài, chép nguyên vào vở. Dũng nhờ Gemini hỏi vặn bài thuyết trình của mình, rồi tự trả lời từng câu.
 
 Vậy những bạn nào đang dùng AI để leo lên cao hơn trên chiếc thang học tập?
 
-![Những bạn nào dùng AI để leo lên cao hơn?](/assets/img/posts/2026-hoc-cach-hoc-09.jpg)
+![Những bạn nào dùng AI để leo lên cao hơn?](/assets/img/posts/hdlife/2026-12-20-1fd79f4f.jpg)
 
 ---
 
@@ -95,9 +95,9 @@ Nhưng khi có AI thì nó lại trở thành hiện thực được, vì chỉ 
 
 Ê mà không chỉ tui tự làm tự mê nha. Dựa trên nét mặt các bạn nhỏ thì có vẻ các bạn ấy cũng đã rất vui. Và dựa trên các câu trả lời thì các bạn cũng đã khá ngấm.
 
-![Các bạn lên bảng](/assets/img/posts/2026-hoc-cach-hoc-01.jpg)
+![Các bạn lên bảng](/assets/img/posts/hdlife/2026-12-20-e8fe0521.jpg)
 
-![Về đích](/assets/img/posts/2026-hoc-cach-hoc-12.jpg)
+![Về đích](/assets/img/posts/hdlife/2026-12-20-01656efc.jpg)
 
 Thank you AI.
 

@@ -15,7 +15,7 @@ Dạy người lớn 23+ thì mình quen rồi. Dạy các bạn 7 tuổi thì..
 
 Hôm đó Hà Nội bụp một phát đón cái lạnh đầu mùa. Cũng là lần đầu tiên ông Dũng đứng lớp cho các bạn nhỏ lớp 2B0, lớp của con gái mình.
 
-![Ông Dũng trên lớp 2B0](/assets/img/posts/2026-mai-nay-em-lon-01.jpg)
+![Ông Dũng trên lớp 2B0](/assets/img/posts/hdlife/2026-12-20-13ba8b09.jpg)
 
 Đây là chương trình "Cha mẹ cùng thầy cô lên lớp" của Hệ thống giáo dục May Academy. Cảm ơn nhà trường vì chương trình rất thú vị này. Và cảm ơn các phụ huynh khác đã liều mình giao con cho ông Dũng trong (những) 40 phút lận :D
 
@@ -23,49 +23,49 @@ Nội dung buổi sinh hoạt trải nghiệm thì được cả vợ và con g�
 
 Toàn bộ slide của buổi học đây:
 
-![Slide 1](/assets/img/posts/2026-mai-nay-em-lon-03.jpg)
+![Slide 1](/assets/img/posts/hdlife/2026-12-20-6a29721d.jpg)
 
-![Slide 2](/assets/img/posts/2026-mai-nay-em-lon-04.jpg)
+![Slide 2](/assets/img/posts/hdlife/2026-12-20-90271d2e.jpg)
 
-![Slide 3](/assets/img/posts/2026-mai-nay-em-lon-05.jpg)
+![Slide 3](/assets/img/posts/hdlife/2026-12-20-6bbe4771.jpg)
 
-![Slide 4](/assets/img/posts/2026-mai-nay-em-lon-06.jpg)
+![Slide 4](/assets/img/posts/hdlife/2026-12-20-d42bed4b.jpg)
 
-![Slide 5](/assets/img/posts/2026-mai-nay-em-lon-07.jpg)
+![Slide 5](/assets/img/posts/hdlife/2026-12-20-96323f7f.jpg)
 
-![Slide 6](/assets/img/posts/2026-mai-nay-em-lon-08.jpg)
+![Slide 6](/assets/img/posts/hdlife/2026-12-20-45cfcd7b.jpg)
 
-![Slide 7](/assets/img/posts/2026-mai-nay-em-lon-09.jpg)
+![Slide 7](/assets/img/posts/hdlife/2026-12-20-9df6fa9a.jpg)
 
-![Slide 8](/assets/img/posts/2026-mai-nay-em-lon-10.jpg)
+![Slide 8](/assets/img/posts/hdlife/2026-12-20-a98169fd.jpg)
 
-![Slide 9](/assets/img/posts/2026-mai-nay-em-lon-11.jpg)
+![Slide 9](/assets/img/posts/hdlife/2026-12-20-b001ac0e.jpg)
 
-![Slide 10](/assets/img/posts/2026-mai-nay-em-lon-12.jpg)
+![Slide 10](/assets/img/posts/hdlife/2026-12-20-98b784af.jpg)
 
-![Slide 11](/assets/img/posts/2026-mai-nay-em-lon-13.jpg)
+![Slide 11](/assets/img/posts/hdlife/2026-12-20-a91c0308.jpg)
 
-![Slide 12](/assets/img/posts/2026-mai-nay-em-lon-14.jpg)
+![Slide 12](/assets/img/posts/hdlife/2026-12-20-34df5790.jpg)
 
-![Slide 13](/assets/img/posts/2026-mai-nay-em-lon-15.jpg)
+![Slide 13](/assets/img/posts/hdlife/2026-12-20-0ceddd62.jpg)
 
-![Slide 14](/assets/img/posts/2026-mai-nay-em-lon-16.jpg)
+![Slide 14](/assets/img/posts/hdlife/2026-12-20-ea595712.jpg)
 
-![Slide 15](/assets/img/posts/2026-mai-nay-em-lon-17.jpg)
+![Slide 15](/assets/img/posts/hdlife/2026-12-20-d3b09f5f.jpg)
 
-![Slide 16](/assets/img/posts/2026-mai-nay-em-lon-18.jpg)
+![Slide 16](/assets/img/posts/hdlife/2026-12-20-2c1af9d4.jpg)
 
-![Slide 17](/assets/img/posts/2026-mai-nay-em-lon-19.jpg)
+![Slide 17](/assets/img/posts/hdlife/2026-12-20-64effa19.jpg)
 
-![Slide 18](/assets/img/posts/2026-mai-nay-em-lon-20.jpg)
+![Slide 18](/assets/img/posts/hdlife/2026-12-20-c64f4880.jpg)
 
-![Slide 19](/assets/img/posts/2026-mai-nay-em-lon-21.jpg)
+![Slide 19](/assets/img/posts/hdlife/2026-12-20-c92ae228.jpg)
 
-![Slide 20](/assets/img/posts/2026-mai-nay-em-lon-22.jpg)
+![Slide 20](/assets/img/posts/hdlife/2026-12-20-b5cc8a1a.jpg)
 
-![Slide 21](/assets/img/posts/2026-mai-nay-em-lon-23.jpg)
+![Slide 21](/assets/img/posts/hdlife/2026-12-20-b6a65871.jpg)
 
-![Slide 22](/assets/img/posts/2026-mai-nay-em-lon-24.jpg)
+![Slide 22](/assets/img/posts/hdlife/2026-12-20-6868fda0.jpg)
 
 ---
 

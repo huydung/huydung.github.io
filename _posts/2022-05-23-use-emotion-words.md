@@ -1,6 +1,6 @@
 ---
 layout: post
-title: One Simple Change in Communication to Be A More Human and Effective Leader.
+title: "One Simple Change in Communication to Be A More Human and Effective Leader."
 date: 2022-05-23
 categories: [english, skills, leadership]
 image: no

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 1 failure and 3 big lessons on giving presentations
+title: "1 failure and 3 big lessons on giving presentations"
 categories: [english, skills]
 date: 2022-08-16
 hdlife_id: blgc3a060

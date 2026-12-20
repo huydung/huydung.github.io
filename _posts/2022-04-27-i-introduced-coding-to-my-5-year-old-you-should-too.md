@@ -1,6 +1,6 @@
 ---
 layout: post
-title: I introduced Coding to my 5-year-old. You should, too.
+title: "I introduced Coding to my 5-year-old. You should, too."
 categories: [english, life]
 tags: [parenting, education, programming, children, life]
 date: 2022-04-27

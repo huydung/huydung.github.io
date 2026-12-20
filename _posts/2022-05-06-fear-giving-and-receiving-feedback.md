@@ -46,4 +46,4 @@ Focus on behaviors, not emotions or intentions.
 
 Focus on the future, not dwelling in or arguing about the past.
 
-And that is for the foundation. Coming next: [a specific playbook on giving Effective Feedback]({% post_url 2022-05-07-how-to-give-great-feedback-that-encourages-effective-future-behaviors %}).
+And that is for the foundation. Coming next: [a specific playbook on giving Effective Feedback](https://huydung.com/blog/2022-how-to-give-great-feedback-that-encourages-effective-future-behaviors/).

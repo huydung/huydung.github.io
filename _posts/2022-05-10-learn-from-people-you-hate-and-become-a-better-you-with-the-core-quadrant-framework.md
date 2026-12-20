@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Learn from People you Hate and Become a Better You with the Core Quadrant framework
+title: "Learn from People you Hate and Become a Better You with the Core Quadrant framework"
 categories: [english, life, leadership]
 tags: [self-improvement, psychology, framework, growth, relationships]
 date: 2022-05-10

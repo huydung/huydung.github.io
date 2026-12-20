@@ -1,6 +1,6 @@
 ---
 layout: post
-title: The 5Cs that make a Dream Employee
+title: "The 5Cs that make a Dream Employee"
 categories: [english, career, peopledev]
 date: 2022-08-12
 hdlife_id: blge6e6a6
@@ -18,7 +18,7 @@ How, then, can someone start making progress in becoming a Dream Employee?
 
 Imagine a 3-layer onion.
 
-![The 5Cs Framework](/assets/img/posts/5c-employee.png)
+![The 5Cs Framework](/assets/img/posts/hdlife/2026-12-20-fe2bb0db.jpg)
 
 **CONTRIBUTION** is at the outermost layer. It's what you DO that benefit the organization in a meaningful way.
 

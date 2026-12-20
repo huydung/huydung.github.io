@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Numbers alone are meaningless. Here is how to communicate them effectively.
+title: "Numbers alone are meaningless. Here is how to communicate them effectively."
 date: 2022-05-11
 categories: [english, skills]
 image: no
@@ -43,10 +43,8 @@ By this time, I believe everyone in the room is already impressed. But I am not 
 “*And 87.1 Billion is the revenue of other segments of Video Games - Consoles, PC, eSports - you name it. Since 2021, our company has been expanding into these territories. We will release big titles here this year.
 In total, the whole revenue of the Video Games Industry is 180.3 Billion USD, and it has been on a continuous growth track for decades.*”
 
-![Revenue in 2021 of major digital entertainment industry](/assets/img/posts/digital-entertainment-industry-sizes.png)
+![Revenue in 2021 of major digital entertainment industry](/assets/img/posts/hdlife/2026-12-20-8ec3cd01.jpg)
 
 > “*Our industry is not "big" - it is HUGE. It is the biggest type of digital entertainment, by far. 9 times bigger than Music. 3 times bigger than Movies.*”
-{:.lead}
 
 Would you nod your head and remember the main point now? I bet you do.
-

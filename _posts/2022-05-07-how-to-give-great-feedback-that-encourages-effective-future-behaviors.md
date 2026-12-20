@@ -7,7 +7,7 @@ image: no
 hdlife_id: blgc6f58b
 ---
 
-True feedback is [a gift of improvement]({% post_url 2022-05-06-fear-giving-and-receiving-feedback %}) that you give someone.
+True feedback is [a gift of improvement](https://huydung.com/blog/2022-fear-giving-and-receiving-feedback/) that you give someone.
 
 But for them to be effective, you need to prepare and deliver them well. Here is the simple guide that you can apply on most occasions - be it giving feedback to your team members, your children, or even your boss.
 

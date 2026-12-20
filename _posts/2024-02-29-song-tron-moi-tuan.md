@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Sống trọn mỗi tuần - Bạn không có nhiều đâu
+title: "Sống trọn mỗi tuần - Bạn không có nhiều đâu"
 image:
   path: /assets/img/posts/2024-song-tron-1.png
 categories: [vietnamese, life]
@@ -24,7 +24,7 @@ OK, let's go.
 
 ## Cuộc đời mình, hóa ra, không có nhiều-tuần-để-sống lắm đâu
 
-![4000 tuần](/assets/img/posts/2024-song-tron-2.png)
+![4000 tuần](/assets/img/posts/hdlife/2026-12-20-d6b3b298.jpg)
 
 Này nhé, mỗi 1 năm có 52 tuần. Mỗi một cột các ô vuông trong hình chính là ứng với 52 tuần đó.
 
@@ -42,7 +42,7 @@ Bạn à, con số chính xác không quá quan trọng. Điều quan trọng l�
 
 Giống như mẹ tôi, khi bà còn vài tháng nữa là 39 tuổi, khi tôi sắp 12 tuổi, mẹ tôi mất. Boom. Hôm qua còn ngồi nói chuyện với mình, hôm sau biến mất. Toàn bộ những ô vuông về sau, biết bao điều có-thể đã làm được, biến mất. Có thế thôi.
 
-![Mỗi tuần như viên kim cương](/assets/img/posts/2024-song-tron-3.png)
+![Mỗi tuần như viên kim cương](/assets/img/posts/hdlife/2026-12-20-0d7bba37.jpg)
 
 Trên trang waitbutwhy, tác giả ví mỗi tuần như một viên kim cương nhỏ 0.05 cara – nhỏ mà đủ sáng và đẹp để đính lên nhẫn.
 
@@ -72,7 +72,7 @@ Giống như mỗi tuần, nếu ta chăm sóc bản thân, học hỏi, cống 
 
 ## Mỗi-tuần chính là 1 đơn vị thời gian hoàn-hảo để sống cho trọn vẹn
 
-![Lý do 1](/assets/img/posts/2024-song-tron-4.png)
+![Lý do 1](/assets/img/posts/hdlife/2026-12-20-c8065472.jpg)
 
 Ở khía cạnh khác thực-tế hơn, thì mỗi-tuần cũng chính là đơn-vị thời gian hoàn hảo để bạn lấy nó làm nhịp-điệu chính cho cuộc sống của mình, làm những viên gạch để xây dựng lên cuộc sống của mình.
 
@@ -82,19 +82,19 @@ Có 4 lí do chính khiến tôi nói vậy:
 
 Luôn luôn là 7 ngày. Có 1 kiểu mẫu rõ ràng mà cả xã hội đều vận động xung quanh đó – mở cửa vào cuối tuần hay không, học vào 3-5-7 hay 2-4-6, vân vân. Do đó, sẽ dễ dàng hơn để bạn thiết lập thói quen hoặc xây dựng quy-trình của mình cũng dựa trên tuần. Ví dụ tôi đã vài lần cố gắng "dậy sớm mỗi ngày" hoặc "thể dục mỗi ngày", thì đều thất bại. Nhưng khi chấp-nhận rằng – OK, tôi sẽ dậy sớm và thể dục tất cả các ngày đi làm đi học bt trong tuần. Cuối tuần ngủ muộn rồi chiều mới đi chơi ngoài trời với tụi nhóc -> thì nó rất đơn giản, dễ dàng.
 
-![Lý do 2](/assets/img/posts/2024-song-tron-5.png)
+![Lý do 2](/assets/img/posts/hdlife/2026-12-20-6a292e4a.jpg)
 
 **Hai là, một tuần là đủ-dài để đạt được những bước tiến đáng kể trong các mục tiêu dài hạn của bạn.**
 
 Đặc biệt là đủ dài để bạn có thể sống/làm được hết các vai trò của mình. Không ai có thể cân bằng được tất cả: Công việc, gia đình, bạn bè, sở thích, thể thao… MỖI NGÀY. Nhưng cân bằng tất cả các lĩnh vực đó – các mảnh ghép trong bánh-xe cuộc đời – MỖI TUẦN, thì hoàn toàn khả thi, và rất nên hướng đến!
 
-![Lý do 3](/assets/img/posts/2024-song-tron-6.png)
+![Lý do 3](/assets/img/posts/hdlife/2026-12-20-077c28f3.jpg)
 
 **Ba là, một tuần lại cũng đủ-ngắn để mình nhìn lại thường xuyên và đưa ra các chỉnh sửa cần thiết.**
 
 Đã bao giờ bạn đặt ra những mục tiêu rất to tát cho cả-năm, rồi sau một vài tuần đã bỏ cuộc? Thay vì cảm giác thất bại và thất vọng đó, sẽ tốt hơn nếu bạn thường xuyên đặt ra các mục tiêu nhỏ cho TỪNG TUẦN, dựa trên định hướng của các mục tiêu dài hạn. Khi đó bạn sẽ có cảm giác gấp rút hơn, sẽ dễ duy trì động lực dể làm hơn. Và chỉ ngay sau 1 tuần, mình đã có thể nhìn lại xem đạt hay chưa đạt, vấn đề ở đâu, cần sửa gì, hay thậm chí có cần thay-đổi mục tiêu dài hạn hay không?
 
-![Lý do 4](/assets/img/posts/2024-song-tron-7.png)
+![Lý do 4](/assets/img/posts/hdlife/2026-12-20-e1665764.jpg)
 
 **Và cuối cùng, chúng ta có đủ-ít tuần để dễ dàng nhìn-lại, lưu-giữ sau 1 khoảng thời gian dài. 1 năm có mỗi 52 tuần à.**
 
@@ -110,7 +110,7 @@ Từng hạt-giống tương-lai đó?
 
 ## 3 câu hỏi / 3 điều tôi luôn hướng đến, mỗi tuần
 
-![3 câu hỏi](/assets/img/posts/2024-song-tron-8.png)
+![3 câu hỏi](/assets/img/posts/hdlife/2026-12-20-9351a4cf.jpg)
 
 Mỗi tuần, bạn đều nên dành thời gian để nhìn lại những trải nghiệm trong tuần vừa qua, đặt mục tiêu và lên kế hoạch cho tuần sắp tới. Lưu giữ lại những chiêm nghiệm đó – cho chính mình trong tương lai, thâm chí cho người thân, con cháu mình.
 
@@ -122,7 +122,7 @@ Tự hỏi, tuần vừa rồi của mình, mình có đã
 
 - **GROW – PHÁT TRIỂN**: Mình có học hỏi, rèn luyện, trưởng thành lên được chút nào không? Có đầu-tư để làm những tuần-sắp-tới của-mình tốt đẹp hơn?
 
-![Template](/assets/img/posts/2024-song-tron-9.png)
+![Template](/assets/img/posts/hdlife/2026-12-20-2cf0cbe5.jpg)
 
 Rồi, bạn có thể tự tạo, hoặc sử dụng mẫu template bảng tính Google Sheets – dùng trực tiếp online hoặc là in ra và dán lên 1 chỗ nào đó mình thường xuyên nhìn thấy. Trong đó đã có sẵn 52 tuần của năm 2024. Hoặc cũng có thể lấy ra 1 tờ giấy và tự kẻ ra 52 tuần của năm nay.
 

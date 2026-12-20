@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Nghịch-lý về Động-lực Làm việc
+title: "Nghịch-lý về Động-lực Làm việc"
 categories: [vietnamese, leadership]
 tags: [motivation, intrinsic-motivation, management, dan-pink, ramp, autonomy, mastery, purpose]
 date: 2024-01-13
@@ -18,7 +18,7 @@ hdlife_id: blgdcf0f0
 
 Có 1 thử nghiệm yêu cầu người tham gia CHỈ dùng các dụng cụ trong hình, hãy gắn cây nến đang-cháy lên-vách, sao cho sáp nến không chảy xuống mặt bàn:
 
-![Candle Problem](/assets/img/posts/2024-01-13-nghich-ly-ve-dong-luc-lam-viec/candle-problem-1.png)
+![Candle Problem](/assets/img/posts/hdlife/2026-12-20-9bb78d28.jpg)
 
 ---
 
@@ -55,13 +55,13 @@ Khoa học Tâm lý đã chứng minh sự-thật đó qua nhiều kiểm nghi�
 
 Nhưng khi bài toán được đưa ra như thế này, thì động lực từ tiền thưởng lại giúp nhóm A chiến thắng và giải được NHANH HƠN!
 
-![Alternative Candle Problem](/assets/img/posts/2024-01-13-nghich-ly-ve-dong-luc-lam-viec/candle-problem-2.png)
+![Alternative Candle Problem](/assets/img/posts/hdlife/2026-12-20-64799ee5.jpg)
 
 ---
 
 Vì ở đây, lời giải trở nên hết sức rõ ràng - Người ta không cần phải động não để vượt qua bẫy-tư-duy về tác-dụng của cái hộp.
 
-![Candle Problem Solution](/assets/img/posts/2024-01-13-nghich-ly-ve-dong-luc-lam-viec/candle-solution.png)
+![Candle Problem Solution](/assets/img/posts/hdlife/2026-12-20-0da801a1.jpg)
 
 ---
 
@@ -126,7 +126,7 @@ Nên đến giờ, với bài TED này, có một số quan điểm tôi muốn 
 
 4 yếu tố này tạo nên mô hình **R.A.M.P** - Cái bệ phóng để tạo động lực mạnh mẽ cho con người vượt lên chính mình và làm được những điều to lớn hơn.
 
-![RAMP Framework](/assets/img/posts/2024-01-13-nghich-ly-ve-dong-luc-lam-viec/ramp-framework.jpg)
+![RAMP Framework](/assets/img/posts/hdlife/2026-12-20-8fbabe00.jpg)
 
 ## Một ví dụ về RAMP
 
@@ -138,7 +138,7 @@ Khi thiết kế chương trình đào tạo về Leadership trong nội bộ c�
 - Có phần thưởng nhỏ cho từng team thuyết trình, từng buổi, ở các mức độ khác nhau, tuỳ theo vote của người nghe
 - Có template và hướng dẫn chuẩn từng bước để đảm bảo những gì các team chuẩn bị sẽ được sử dụng để tạo nên 1 handbook về leadership cho toàn bộ các lứa leaders về sau.
 
-![Leadership Program Structure](/assets/img/posts/2024-01-13-nghich-ly-ve-dong-luc-lam-viec/leadership-program.png)
+![Leadership Program Structure](/assets/img/posts/hdlife/2026-12-20-575e4725.jpg)
 
 Khi tôi giới thiệu cách làm đó thì ai cũng hoảng. Chài ai, thế lỡ có nhóm nào đó làm chán quá thì sao? Ảnh hưởng đến cả lớp. Thế lỡ họ không theo được thì sao? Chương trình dài quá. Vân vân.
 
