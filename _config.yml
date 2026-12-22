@@ -18,6 +18,8 @@ baseurl:               ''
 # Language of your content in 2-letter code, e.g.: en, de.
 # You may also provide a location, e.g.: en-us, de_AT.
 lang:                  en
+# Without this the build uses UTC and posts written before 7am show the previous day
+timezone:              Asia/Ho_Chi_Minh
 
 # The title of your blog. Used in the sidebar and the browser tab.
 title:                 Huy Dũng
@@ -271,6 +273,7 @@ hydejack:
   # Buyers of the PRO version can opt to hide all dates from the theme.
   # Frequent consumers of online content will know that nothing devalues a post like
   # seeing an old date. 
+  # The Yahoo! 360 posts always show their date (see _includes/components/post*.html)
   hide_dates:          true
 
   # Similarly, showing last modified date can devalue a post if it is too far in the past.
