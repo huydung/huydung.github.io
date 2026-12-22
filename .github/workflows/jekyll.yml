@@ -75,6 +75,7 @@ jobs:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request' # GitHub Pages only accepts deploys from master
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
