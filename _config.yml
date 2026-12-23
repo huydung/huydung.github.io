@@ -272,8 +272,7 @@ hydejack:
   # Buyers of the PRO version can opt to hide all dates from the theme.
   # Frequent consumers of online content will know that nothing devalues a post like
   # seeing an old date. 
-  # The Yahoo! 360 posts always show their date (see _includes/components/post*.html)
-  hide_dates:          true
+  hide_dates:          false
 
   # Similarly, showing last modified date can devalue a post if it is too far in the past.
   hide_last_modified:  false
