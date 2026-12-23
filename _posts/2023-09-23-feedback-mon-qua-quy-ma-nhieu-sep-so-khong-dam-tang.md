@@ -21,30 +21,7 @@ Cho nên, tất cả các sếp, mới hay cũ, nếu chưa biết cách làm t�
 
 Và các bạn có thể THỰC HÀNH NGAY VÀ LUÔN bằng cách comment vô đây feedback của các bạn cho tui được không ạ????? ❤️
 
-![](/assets/img/posts/hdlife/2026-12-23-d1adf9a9.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d30e6063.jpg)
+<div class="slides" style="--ratio:0.803" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-779db919.jpg" alt="Slide 1 of 14" width="1080" height="1345"><img src="/assets/img/posts/hdlife/2026-12-23-e0a2cc1e.jpg" alt="Slide 2 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-86fba0d9.jpg" alt="Slide 3 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-9e1bf0f6.jpg" alt="Slide 4 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-e5d37948.jpg" alt="Slide 5 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-81dda0bc.jpg" alt="Slide 6 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-64cf041f.jpg" alt="Slide 7 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-d3cbd04e.jpg" alt="Slide 8 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-841df95d.jpg" alt="Slide 9 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-6150108a.jpg" alt="Slide 10 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-7ec4061f.jpg" alt="Slide 11 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-e7bbcc96.jpg" alt="Slide 12 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-34334894.jpg" alt="Slide 13 of 14" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-8d5466e6.jpg" alt="Slide 14 of 14" width="1080" height="1345" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 14</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-9a542b19.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3bd0947c.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-9481377f.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-f8460f5b.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b97fa1df.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b27403fc.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-ba683784.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b7e0f046.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-6328b5ed.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-927bf98f.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-8e60b44d.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-bc69d250.jpg)

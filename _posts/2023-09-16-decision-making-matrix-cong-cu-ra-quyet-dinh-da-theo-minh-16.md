@@ -15,26 +15,7 @@ Muốn check thì phải chịu khó đọc bài rồi gõ lại đường dẫn
 
 Tuần 8 của series Học làm Sếp nhỏ 🙂
 
-![](/assets/img/posts/hdlife/2026-12-23-e47f6333.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a99c75fd.jpg)
+<div class="slides" style="--ratio:0.803" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-3e8132b8.jpg" alt="Slide 1 of 12" width="1080" height="1345"><img src="/assets/img/posts/hdlife/2026-12-23-631dc73c.jpg" alt="Slide 2 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-d3beb0c1.jpg" alt="Slide 3 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-d3019d9c.jpg" alt="Slide 4 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-10e27fc0.jpg" alt="Slide 5 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-f6d6b142.jpg" alt="Slide 6 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-b7c67fa0.jpg" alt="Slide 7 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-1699f248.jpg" alt="Slide 8 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-7b760985.jpg" alt="Slide 9 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-5e55b36f.jpg" alt="Slide 10 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-61f9f67d.jpg" alt="Slide 11 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-98d6af26.jpg" alt="Slide 12 of 12" width="1080" height="1345" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 12</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-baf04f53.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5a453053.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-3cf25cac.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-4eba00f3.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-071fe568.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-9666455c.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-60406fa6.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-ca001b01.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-8e615100.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-ba61a6eb.jpg)

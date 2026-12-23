@@ -13,26 +13,7 @@ Thì bạn cũng sẽ hiểu, làm sếp nhỏ, lại còn phải thúc người
 
 (Mà, nói đi thì phải nói lại, cái sự học và phát triển và giúp người khác phát triển, nếu làm được, nó SƯỚNG dã man.)
 
-![](/assets/img/posts/hdlife/2026-12-23-f58c5f47.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-6b46c0b5.jpg)
+<div class="slides" style="--ratio:0.803" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-eb89cf7a.jpg" alt="Slide 1 of 12" width="1080" height="1345"><img src="/assets/img/posts/hdlife/2026-12-23-a9e3e8e5.jpg" alt="Slide 2 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-a8d96b07.jpg" alt="Slide 3 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-9aaefbbf.jpg" alt="Slide 4 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-6c07f3bc.jpg" alt="Slide 5 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-35a826ed.jpg" alt="Slide 6 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-a7c3a019.jpg" alt="Slide 7 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-52216421.jpg" alt="Slide 8 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-6c27fe6a.jpg" alt="Slide 9 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-096a6234.jpg" alt="Slide 10 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-9ab9ee04.jpg" alt="Slide 11 of 12" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-f8d3bcf6.jpg" alt="Slide 12 of 12" width="1080" height="1345" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 12</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-eb65d6a0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-33f26147.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-a5665fb9.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-cdcbc09d.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-c6a5544c.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b999aede.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-9a617260.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-a9035238.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b0a58d74.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-afb7f13a.jpg)

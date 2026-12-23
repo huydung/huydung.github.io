@@ -20,12 +20,7 @@ AI can now handle the full technical execution — code, graphics, docs, and mor
 
 It's more elaborate than simply "give AI a prompt and you got a game", though. Curious to learn how? Then check out my guide here: https://huydung.com/static/ai-game-proto.html
 
-![](/assets/img/posts/hdlife/2026-12-23-9b3c62fa.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0f2f22dc.jpg)
+<div class="slides" style="--ratio:2.051" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-9b3c62fa.jpg" alt="Slide 1 of 5" width="800" height="390"><img src="/assets/img/posts/hdlife/2026-12-23-0f2f22dc.jpg" alt="Slide 2 of 5" width="907" height="845" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-3cd9fd7c.jpg" alt="Slide 3 of 5" width="800" height="410" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-2bbbbfc5.jpg" alt="Slide 4 of 5" width="800" height="446" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-8be1432e.jpg" alt="Slide 5 of 5" width="800" height="449" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 5</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-3cd9fd7c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2bbbbfc5.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-8be1432e.jpg)

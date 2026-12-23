@@ -15,22 +15,7 @@ Làm biểu đồ sáng tỏ, thuyết phục, không cần phải dùng tool g�
 
 Còn muốn học cả phần "làm đúng" (trước khi làm-đẹp), thì search mạng đi nha, tài liệu sách vở đầy ra :P Hoặc ping riêng tui nha 🙂
 
-![](/assets/img/posts/hdlife/2026-12-23-14bc3d8c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a8f854c2.jpg)
+<div class="slides" style="--ratio:0.823" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-6259ec09.jpg" alt="Slide 1 of 10" width="1080" height="1312"><img src="/assets/img/posts/hdlife/2026-12-23-1d6c7347.jpg" alt="Slide 2 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-351da342.jpg" alt="Slide 3 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-40c608a8.jpg" alt="Slide 4 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-c9c06198.jpg" alt="Slide 5 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-64cf2fa8.jpg" alt="Slide 6 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-738522a0.jpg" alt="Slide 7 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-400bba90.jpg" alt="Slide 8 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-35e4bee9.jpg" alt="Slide 9 of 10" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-6b36ec38.jpg" alt="Slide 10 of 10" width="1080" height="1312" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 10</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-d9b083a2.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-bb3c3e32.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-0865f0fa.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-d50b0f65.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-68442c9a.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-126ab23c.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-d62ca56b.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-3b79917b.jpg)

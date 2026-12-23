@@ -13,26 +13,7 @@ Nếu thành thực với bản thân, chắc chắn bạn cũng có sự dị �
 
 Vậy có cách nào để thực-sự kết nối, tôn trọng, học hỏi tốt hơn từ những người đó không?🤔
 
-![](/assets/img/posts/hdlife/2026-12-23-291867c7.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f2ff9c9c.jpg)
+<div class="slides" style="--ratio:0.823" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-b1f832d6.jpg" alt="Slide 1 of 12" width="1080" height="1312"><img src="/assets/img/posts/hdlife/2026-12-23-399d17be.jpg" alt="Slide 2 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-da211580.jpg" alt="Slide 3 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-85fdb3b6.jpg" alt="Slide 4 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-c6501d28.jpg" alt="Slide 5 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-80b02b51.jpg" alt="Slide 6 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-16eb251f.jpg" alt="Slide 7 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-43a362cb.jpg" alt="Slide 8 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-9ba1858e.jpg" alt="Slide 9 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-711bca39.jpg" alt="Slide 10 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-57acd19a.jpg" alt="Slide 11 of 12" width="1080" height="1312" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-90ab0a2d.jpg" alt="Slide 12 of 12" width="1080" height="1312" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 12</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-b0190ee0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0663cfa4.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-077dc44a.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-f6c34b6b.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-cc99a5a7.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-10a42472.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-383fbeb0.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b1733bb8.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-ae854853.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-cd4c2f3d.jpg)

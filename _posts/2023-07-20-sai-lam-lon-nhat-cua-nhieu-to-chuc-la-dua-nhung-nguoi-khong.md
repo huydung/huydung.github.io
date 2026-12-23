@@ -43,22 +43,7 @@ Khi đó, đây là roadmap 12 chủ đề mà tôi nghĩ là căn bản, nền 
 
 Muốn trao đổi trực tiếp? => nhắn tin nghe.
 
-![](/assets/img/posts/hdlife/2026-12-23-7470d82e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9b25a39d.jpg)
+<div class="slides" style="--ratio:0.803" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-2d5a4de7.jpg" alt="Slide 1 of 10" width="1080" height="1345"><img src="/assets/img/posts/hdlife/2026-12-23-9365f13b.jpg" alt="Slide 2 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-c211e80d.jpg" alt="Slide 3 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-fca92118.jpg" alt="Slide 4 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-482754fc.jpg" alt="Slide 5 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-18be5291.jpg" alt="Slide 6 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-643e86f8.jpg" alt="Slide 7 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-791a57e3.jpg" alt="Slide 8 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-4d6d62f2.jpg" alt="Slide 9 of 10" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-7a4d1581.jpg" alt="Slide 10 of 10" width="1080" height="1345" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 10</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-10bbe72e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d9279e88.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-a3b2ddd3.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-9b2066ef.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-602ea157.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-28a45af5.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-83580b1b.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-eef3dcd8.jpg)

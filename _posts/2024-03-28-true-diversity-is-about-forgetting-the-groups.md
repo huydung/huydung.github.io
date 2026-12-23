@@ -34,8 +34,7 @@ P/S: When you actually take the time to comment one of your leadership principle
 
 #huydung #leadership #chillManager #introvertLeader
 
-![](/assets/img/posts/hdlife/2026-12-23-b2402a6a.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8e5d0e15.jpg)
+<div class="slides" style="--ratio:1.501" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-b2402a6a.jpg" alt="Slide 1 of 3" width="800" height="533"><img src="/assets/img/posts/hdlife/2026-12-23-8e5d0e15.jpg" alt="Slide 2 of 3" width="800" height="450" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-6e28f499.jpg" alt="Slide 3 of 3" width="800" height="450" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 3</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-6e28f499.jpg)
+

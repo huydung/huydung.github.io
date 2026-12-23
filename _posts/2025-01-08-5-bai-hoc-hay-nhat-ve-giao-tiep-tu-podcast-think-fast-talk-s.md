@@ -32,16 +32,7 @@ Nếu quan điểm, tiếng nói của bạn hiện tại thường hay bị b�
 
 P/S: Bạn có nghe podcast không? Nếu có, episode nào gần đây bạn thấy hay ho nhất?
 
-![](/assets/img/posts/hdlife/2026-12-23-435b41bb.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-59d9b45d.jpg)
+<div class="slides" style="--ratio:1.000" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-435b41bb.jpg" alt="Slide 1 of 7" width="1080" height="1080"><img src="/assets/img/posts/hdlife/2026-12-23-59d9b45d.jpg" alt="Slide 2 of 7" width="1080" height="1080" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-4ae9ae0c.jpg" alt="Slide 3 of 7" width="1080" height="1080" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-2d99eb06.jpg" alt="Slide 4 of 7" width="1080" height="1080" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-84c38c0a.jpg" alt="Slide 5 of 7" width="1080" height="1080" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-01befaa0.jpg" alt="Slide 6 of 7" width="1080" height="1080" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-b2f0bee3.jpg" alt="Slide 7 of 7" width="1080" height="1080" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 7</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-4ae9ae0c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2d99eb06.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-84c38c0a.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-01befaa0.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-b2f0bee3.jpg)

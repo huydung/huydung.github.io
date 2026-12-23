@@ -33,12 +33,7 @@ Và thế là ai tham gia workshop cũng sẽ có 1 trải nghiệm tốt hơn c
 
 Yêu!
 
-![](/assets/img/posts/hdlife/2026-12-23-359f4389.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-19ebcbf9.jpg)
+<div class="slides" style="--ratio:1.698" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-359f4389.jpg" alt="Slide 1 of 5" width="720" height="424"><img src="/assets/img/posts/hdlife/2026-12-23-19ebcbf9.jpg" alt="Slide 2 of 5" width="720" height="425" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-de2fa473.jpg" alt="Slide 3 of 5" width="720" height="424" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-03f3dfe1.jpg" alt="Slide 4 of 5" width="720" height="422" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-c6591a06.jpg" alt="Slide 5 of 5" width="800" height="469" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 5</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-de2fa473.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-03f3dfe1.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-c6591a06.jpg)

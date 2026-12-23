@@ -23,20 +23,7 @@ Về sau, bạn ý bảo rằng, cái câu hỏi vu vơ đấy của mình là �
 
 Thật thú vị 🙂 Curieous
 
-![](/assets/img/posts/hdlife/2026-12-23-cab8a4bb.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3684635d.jpg)
+<div class="slides" style="--ratio:0.803" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-23-afa5befa.jpg" alt="Slide 1 of 9" width="1080" height="1345"><img src="/assets/img/posts/hdlife/2026-12-23-b4d6a997.jpg" alt="Slide 2 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-c90643c2.jpg" alt="Slide 3 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-e7400142.jpg" alt="Slide 4 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-670b333a.jpg" alt="Slide 5 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-77023c77.jpg" alt="Slide 6 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-8eb519b9.jpg" alt="Slide 7 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-8d5666fb.jpg" alt="Slide 8 of 9" width="1080" height="1345" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-23-0e198101.jpg" alt="Slide 9 of 9" width="1080" height="1345" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 9</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 
-![](/assets/img/posts/hdlife/2026-12-23-e327d401.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-c093eaed.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-98d6175a.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-c4638212.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-384201e9.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-c30f3f5d.jpg)
-
-![](/assets/img/posts/hdlife/2026-12-23-d44d0c96.jpg)
