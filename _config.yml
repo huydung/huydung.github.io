@@ -188,6 +188,7 @@ defaults:
         type:          WebPage
 
 kramdown:
+  hard_wrap:           true # a single line break in a post is a real line break (poems, lyrics, dialogue)
   math_engine:         mathjax
   math_engine_opts:    {}
   footnote_backlink:   '&#x21a9;&#xfe0e;'
