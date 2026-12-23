@@ -87,3 +87,25 @@ The snippet below will run the code on every `hy-push-state-load` event instead.
   // Run on Hydejack push-state navigation
   document.getElementById('_pushState').addEventListener('hy-push-state-load', setExternalLinksTarget);
 </script>
+
+<!-- Swipeable slides: buttons, arrow keys and the "3 / 12" counter. Listens on document, so it survives push-state navigation. -->
+<script>
+  (function () {
+    function go(track, step) { track.scrollBy({ left: step * track.clientWidth }); }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-slide]');
+      if (b) go(b.closest('.slides').querySelector('.slides-track'), +b.dataset.slide);
+    });
+    document.addEventListener('keydown', function (e) {
+      var step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+      if (step && e.target.classList.contains('slides-track')) { e.preventDefault(); go(e.target, step); }
+    });
+    document.addEventListener('scroll', function (e) {
+      var t = e.target;
+      if (!t.classList || !t.classList.contains('slides-track')) return;
+      var text = Math.round(t.scrollLeft / t.clientWidth) + 1 + ' / ' + t.children.length;
+      var label = t.parentNode.querySelector('.slides-bar span');
+      if (label.textContent !== text) label.textContent = text;
+    }, true);
+  })();
+</script>

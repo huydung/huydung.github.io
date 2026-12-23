@@ -469,3 +469,63 @@ a.no-push-state::after {
 .layout-resume ~ #_drawer .sidebar-about .sidebar-title {
   display: none;
 }
+
+// Swipeable slides (LinkedIn carousels), markup written by scripts/hdlife-sync.mjs.
+// A whole slide always fits on the screen. #{} keeps Sass from evaluating the CSS min().
+.slides {
+  width: #{"min(100%, calc(min(75vh, 38rem) * var(--ratio)))"};
+  margin: 1.5rem auto;
+}
+
+.slides-track {
+  display: flex;
+  aspect-ratio: var(--ratio);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+
+  &::-webkit-scrollbar { display: none; }
+  &:focus-visible { outline: 2px solid #BD0129; outline-offset: 2px; }
+
+  img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: contain;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+}
+
+.slides-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: .5rem;
+  font-variant-numeric: tabular-nums;
+
+  button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--body-color);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover { border-color: #BD0129; }
+    &:focus-visible { outline: 2px solid #BD0129; outline-offset: 2px; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slides-track { scroll-behavior: auto; }
+}

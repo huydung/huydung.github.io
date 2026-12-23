@@ -33,6 +33,22 @@ function topics(title, body) {
   const hits = Object.entries(TOPICS).filter(([, re]) => (title.match(re)?.length ?? 0) * 3 + (body.match(re)?.length ?? 0) >= 3).map(([k]) => k)
   return hits.length ? hits : ['life']
 }
+// Width and height of a JPEG, read from its start-of-frame marker; undefined for anything else.
+function jpegSize(b) {
+  if (b.readUInt16BE(0) !== 0xffd8) return
+  for (let i = 2; i + 9 < b.length; i += 2 + b.readUInt16BE(i + 2)) {
+    const m = b[i + 1]
+    if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]
+  }
+}
+// Three or more photos in a row become one swipeable viewer (styles in my-style.scss, buttons in my-scripts.html).
+async function slides(run) {
+  const urls = [...run.matchAll(/\]\(([^)\s]+)\)/g)].map(m => m[1])
+  const sizes = await Promise.all(urls.map(async u => jpegSize(await readFile('.' + u)) ?? [4, 5]))
+  const imgs = urls.map((u, i) => `<img src="${u}" alt="Slide ${i + 1} of ${urls.length}" width="${sizes[i][0]}" height="${sizes[i][1]}"${i ? ' loading="lazy"' : ''}>`)
+  return `\n<div class="slides" style="--ratio:${(sizes[0][0] / sizes[0][1]).toFixed(3)}" role="group" aria-label="Slides"><div class="slides-track" tabindex="0">${imgs.join('')}</div>`
+    + `<div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / ${urls.length}</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>\n\n`
+}
 const featured = (await readdir('_featured_categories')).map(f => f.replace(/\.md$/, ''))
 
 const files = await readdir('_posts')
@@ -57,11 +73,12 @@ for (const p of posts) {
     if (!existsSync(dest)) await writeFile(dest, Buffer.from(await (await get('/vault/' + src)).arrayBuffer()))
     body = body.split(`](${src})`).join(`](/${dest})`)
   }
+  const src = (p.published ?? '').split(',').filter(x => x && x !== 'huydungcom' && x !== 'web')
+  if (src.includes('linkedin')) for (const [run] of [...body.matchAll(/(?:^!\[[^\]]*\]\(\/assets\/[^)\s]+\)[ \t]*(?:\n+|$(?![\s\S]))){3,}/gm)]) body = body.replace(run, await slides(run))
   const raw = /{[{%]/.test(body)
   if (raw) body = `{% raw %}\n${body}\n{% endraw %}`
   body = body.replace(/^<?https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]+)>?$/gm, // a video link on its own line plays inline
     (_, id) => (raw ? '{% endraw %}' : '') + `{% include youtube.html id="${id}" %}` + (raw ? '{% raw %}' : ''))
-  const src = (p.published ?? '').split(',').filter(x => x && x !== 'huydungcom' && x !== 'web')
   const cats = src.includes('yahoo360') ? ['yahoo360'] // the 2006-2009 diary blog keeps its own shelf
     : [VI.test(title + body) ? 'vietnamese' : 'english', ...topics(title, body)]
   cats.push(...p.refs.map(r => r.split('/').pop().toLowerCase()).filter(c => featured.includes(c)))
