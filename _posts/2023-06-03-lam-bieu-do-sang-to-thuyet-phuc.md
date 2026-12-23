@@ -15,22 +15,22 @@ Làm biểu đồ sáng tỏ, thuyết phục, không cần phải dùng tool g�
 
 Còn muốn học cả phần "làm đúng" (trước khi làm-đẹp), thì search mạng đi nha, tài liệu sách vở đầy ra :P Hoặc ping riêng tui nha 🙂
 
-![](/assets/img/posts/hdlife/2026-12-23-024ae9dc.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-14bc3d8c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e46a24f5.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-a8f854c2.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ba1ca2cc.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d9b083a2.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3ba14830.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-bb3c3e32.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3d6626fa.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-0865f0fa.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-73f4d064.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d50b0f65.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-74b895db.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-68442c9a.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d8c64689.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-126ab23c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-90fb7d53.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d62ca56b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-393c17f5.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3b79917b.jpg)

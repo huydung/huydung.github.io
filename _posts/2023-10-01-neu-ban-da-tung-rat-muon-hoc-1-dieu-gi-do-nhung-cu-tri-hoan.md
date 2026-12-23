@@ -13,26 +13,26 @@ Thì bạn cũng sẽ hiểu, làm sếp nhỏ, lại còn phải thúc người
 
 (Mà, nói đi thì phải nói lại, cái sự học và phát triển và giúp người khác phát triển, nếu làm được, nó SƯỚNG dã man.)
 
-![](/assets/img/posts/hdlife/2026-12-23-942f804b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-f58c5f47.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-21fbf580.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6b46c0b5.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-277f65c7.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-eb65d6a0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2f73d4d8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-33f26147.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-74062e52.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-a5665fb9.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-4fe19176.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-cdcbc09d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9b2ce643.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-c6a5544c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-89bf8edf.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b999aede.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-26cf49d9.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9a617260.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ec228c84.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-a9035238.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-c376993f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b0a58d74.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a9bf7759.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-afb7f13a.jpg)

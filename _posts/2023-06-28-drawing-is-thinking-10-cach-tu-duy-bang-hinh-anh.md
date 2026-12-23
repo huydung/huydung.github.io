@@ -13,26 +13,26 @@ Drawing IS Thinking.
 
 Và nếu bạn nghĩ rằng mình "không biết vẽ" nên không làm được, thì đây là 10 cách diễn đạt/tư duy hình ảnh phổ biến nhất, được minh họa bởi người không biết vẽ, để giúp bạn unlock cái superpower đó!
 
-![](/assets/img/posts/hdlife/2026-12-23-f053e558.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-19533e19.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-de9e8ff8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-e030b48f.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5bfe0ef8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-28bf0f2e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-1d65892b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-2bc8f4d4.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f140d998.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ba940415.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e35d39bb.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-bfd3a820.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-05b90fc2.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ab39714d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dd99f88e.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d1e9f9db.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-29db8592.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6f298220.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8a683354.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-16d580ac.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-6836c36c.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-0a64e9ed.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9b5ad928.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-637af79c.jpg)

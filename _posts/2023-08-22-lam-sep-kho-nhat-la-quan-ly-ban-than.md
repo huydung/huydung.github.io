@@ -11,46 +11,46 @@ Làm sếp,
 Bề mặt mà nói thì thấy khó ở chỗ quản quân.
 Nhưng thực ra, cái khó nhất lại là quản thân.
 
-![](/assets/img/posts/hdlife/2026-12-23-8f6ed3d0.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9b122c49.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-bd4049f3.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-29064d90.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-afba84b6.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-e53dbbac.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dedeb0ef.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6a88e319.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-273c15ae.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3c598ed5.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b2f5b542.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8f69259c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-faabc267.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-09ad7415.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9232e07d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-fb3abf0d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-267dd0c4.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-17473c30.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3de9e6aa.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-20bbab89.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-58b82976.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-4343bcd7.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a469650d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-21f5cf47.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-cab7d996.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-68c6adf4.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-359b6478.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-551988e6.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dedf2076.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-1545c90d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-912e3e14.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ebf3c18a.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ec1843ca.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-fb6231f8.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-86282c3c.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-0bd9c36f.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-44886694.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-86ccec15.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-1ed6549c.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5c80eb03.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ab0aff2d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-7d279038.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dbee1861.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d14944b3.jpg)

@@ -13,7 +13,7 @@ Anh hãy cho em biết, làm sao để duy trì được sự tiến bộ ở 2 
 
 #### Answer
 
-Chân thành cảm ơn em rất nhiều vì đã là người đầu tiên đặt câu hỏi cho anh trong mục “[Hỏi tôi bất kỳ điều gì](http://huydung.com/contact/)” này. Và càng tuyệt hơn khi câu hỏi của em rất hay!
+Chân thành cảm ơn em rất nhiều vì đã là người đầu tiên đặt câu hỏi cho anh trong mục “[Hỏi tôi bất kỳ điều gì](https://docs.google.com/forms/d/e/1FAIpQLSeYmMIn9eZgPpUE6J0SPeUaMPN5KABRE_al-GRZkD2mDeW-Vw/viewform)” này. Và càng tuyệt hơn khi câu hỏi của em rất hay!
 
 Với một số người hên, họ có tình yêu lớn với một điều gì đó, và có thể dành hết thời gian cho nó. Chứ nhiều người khác, họ vướng cái “[The Da Vinci curse](https://www.blinkist.com/en/books/the-da-vinci-curse-en.html)” và lúc nào cũng có nhiều thứ mà họ muốn theo đuổi. Hoặc với nhiều người còn trẻ và tham vọng, thì họ dễ cảm thấy ngợp vì có quá nhiều thứ để học, muốn học.
 

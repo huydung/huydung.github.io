@@ -9,26 +9,26 @@ hdlife_id: li8f7473
 
 Câu trả lời đúng nhất không phải là của experts, càng không phải của tui, mà là câu trả lời bạn tự đề xuất, rồi thảo luận, và đồng thuận với sếp-của-bạn, ha!
 
-![](/assets/img/posts/hdlife/2026-12-23-b29facc4.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ae1427ff.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-35ddfe3c.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-373e7ed4.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-15eeda3d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8fb8f20b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d68e7b83.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8ee71307.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-27bfed26.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-699a036a.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a81399ea.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d487d717.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-46b5096a.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-c99f0b7c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-46d948dc.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-0416d38d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2817e76d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6278e953.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-84452fe7.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-f3f04e50.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-154a48e5.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-202de657.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f119db81.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-c37855d1.jpg)

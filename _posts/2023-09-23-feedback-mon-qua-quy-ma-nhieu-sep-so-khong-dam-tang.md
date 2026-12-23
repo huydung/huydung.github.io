@@ -21,30 +21,30 @@ Cho nên, tất cả các sếp, mới hay cũ, nếu chưa biết cách làm t�
 
 Và các bạn có thể THỰC HÀNH NGAY VÀ LUÔN bằng cách comment vô đây feedback của các bạn cho tui được không ạ????? ❤️
 
-![](/assets/img/posts/hdlife/2026-12-23-42d6c0aa.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d1adf9a9.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b0c26715.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d30e6063.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-fb925059.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9a542b19.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-fa7466d1.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3bd0947c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b4d2a08b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9481377f.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ca3cde5a.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-f8460f5b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-aa57d632.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b97fa1df.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-bf3a7774.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b27403fc.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8f8efcd2.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ba683784.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-7a65ff18.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b7e0f046.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0e83ca9e.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6328b5ed.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-eb78e087.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-927bf98f.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-1568d2e5.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8e60b44d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5bbd98ae.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-bc69d250.jpg)

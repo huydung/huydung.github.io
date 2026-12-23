@@ -11,18 +11,18 @@ Làm sao để:
 Sếp được thảnh thơi, Nhân viên phấn khởi, Việc trôi thuận lợi?
 Trao quyền, bạn ơi!
 
-![](/assets/img/posts/hdlife/2026-12-23-7ba2f2e3.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8598039c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-13a9ea71.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-dc3d19ab.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-4d1134b8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-59d2f285.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-7ecc2bc0.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3ffe84a8.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a2396250.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-27155005.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d13cc64d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9e796f26.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d89ba47b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8230ae69.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-c158de9c.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-e7e915de.jpg)

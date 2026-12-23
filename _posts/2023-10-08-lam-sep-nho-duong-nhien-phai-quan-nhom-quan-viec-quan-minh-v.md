@@ -9,30 +9,30 @@ hdlife_id: li31adeb
 
 Bạn phải QUẢN LÝ SẾP CỦA MÌNH nữa! Managing Up.
 
-![](/assets/img/posts/hdlife/2026-12-23-8cffc751.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ec57b5d1.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e2fe1e31.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-f8275297.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ac5a93c8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-198d53b3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-7bc6350b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-af6df99e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0ccdbc1f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-e6376c60.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-066a0a2e.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-dda887d3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0569f273.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-2f83ac77.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b651fb74.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d59bf5bb.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-fd05f472.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-55418908.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8eab3f1b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-785b4022.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a7a31eca.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6b5a87d5.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-01c77db5.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ad354ace.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-98723ef4.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-b5a4b7cf.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b2bdbebe.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-50500c16.jpg)

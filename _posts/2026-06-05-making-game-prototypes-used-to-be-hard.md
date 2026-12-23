@@ -18,7 +18,7 @@ THAT CONSTRAINT HAS NOW COLLAPSED
 
 AI can now handle the full technical execution — code, graphics, docs, and more — so you can take any idea from concept to playable prototype in a few hours. Test it. Feel whether it's actually fun. Decide if it's worth pursuing before committing real resources. And if it's not — discard it and try the next one, at a cost that makes that affordable.
 
-It's more elaborate than simply "give AI a prompt and you got a game", though. Curious to learn how? Then check out my guide here: https://lnkd.in/gdQAhNJg
+It's more elaborate than simply "give AI a prompt and you got a game", though. Curious to learn how? Then check out my guide here: https://huydung.com/static/ai-game-proto.html
 
 ![](/assets/img/posts/hdlife/2026-12-23-9b3c62fa.jpg)
 

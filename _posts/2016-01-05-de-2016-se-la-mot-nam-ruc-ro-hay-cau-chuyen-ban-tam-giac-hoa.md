@@ -21,7 +21,7 @@ Với hai bạn tam giác dưới đây, một bạn đang hô khẩu quyết l�
 
 *[ảnh không còn: IMG\_1487-1024x963.jpg]*
 
-Mục-tiêu-biến-đổi rất hay gặp khi bạn đặt ra các chỉ tiêu cho nhân viên hoặc cho chính mình trong công việc, và thường cần đáp ứng [S.M.A.R.T](http://www.huydung.com/114009/smart-goals/2015/12/) một cách hoàn hảo. Vài ví dụ nhé:
+Mục-tiêu-biến-đổi rất hay gặp khi bạn đặt ra các chỉ tiêu cho nhân viên hoặc cho chính mình trong công việc, và thường cần đáp ứng [S.M.A.R.T](https://huydung.com/blog/2015-muc-tieu-s-m-a-r-t-cua-a-sao/) một cách hoàn hảo. Vài ví dụ nhé:
 
 * Bạn vốn là một người hăng say tập thể dục và có thể chạy một mạch hết 2 vòng hồ Tây. Mục tiêu của bạn là “tham gia một cuộc đua Marathon trong năm 2016 và cán đích trong phạm vi 4 tiếng”.
 * Bạn đang viết blog đều đặn, và bạn đặt ra mục tiêu năm mới là “tập hợp các bài viết lại và biên tập để tự xuất bản 1 e-book vào tháng 6”.
@@ -114,7 +114,7 @@ Nên bạn tam giác, đừng ngồi mơ mộng suông về việc biến thành
 
 Để bàn về việc đặt và đạt được mục tiêu, thì có vô vàn mẹo mực, lý thuyết. Cá nhân tôi tin rằng, mọi chủ đề đều có những phần là căn bản, quan trọng nhất, đóng vai trò lớn nhất, và ở đây là 4 nguyên tắc vừa rồi. Hy vọng rằng bạn có thể tự luận được ý nghĩa của câu khẩu quyết vui ở trên dùng để tóm lược 4 nguyên tắc đó.
 
-Bạn đang có những mơ ước gì cho tương lai? Bạn có sẵn sàng để [biến chúng thành những mục tiêu cụ thể](http://www.huydung.com/114009/smart-goals/2015/12/), và theo đuổi chúng? Bạn có gặp khó khăn gì cần chia sẻ? Bạn không đồng tình với vài ý tôi trình bày? Đừng ngại ngần [nói với tôi bất kỳ điều gì](http://www.huydung.com/contact/).
+Bạn đang có những mơ ước gì cho tương lai? Bạn có sẵn sàng để [biến chúng thành những mục tiêu cụ thể](https://huydung.com/blog/2015-muc-tieu-s-m-a-r-t-cua-a-sao/), và theo đuổi chúng? Bạn có gặp khó khăn gì cần chia sẻ? Bạn không đồng tình với vài ý tôi trình bày? Đừng ngại ngần [nói với tôi bất kỳ điều gì](https://docs.google.com/forms/d/e/1FAIpQLSeYmMIn9eZgPpUE6J0SPeUaMPN5KABRE_al-GRZkD2mDeW-Vw/viewform).
 
 Chúc cho 2016 của bạn sẽ thực sự là một năm rực rỡ!
 

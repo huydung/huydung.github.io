@@ -15,26 +15,26 @@ Muốn check thì phải chịu khó đọc bài rồi gõ lại đường dẫn
 
 Tuần 8 của series Học làm Sếp nhỏ 🙂
 
-![](/assets/img/posts/hdlife/2026-12-23-58cc9f25.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-e47f6333.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9e98691d.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-a99c75fd.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e0f39c13.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-baf04f53.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-bfa6cbac.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5a453053.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8706bc55.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3cf25cac.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f0e980c4.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-4eba00f3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dc1b1eb7.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-071fe568.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2e5569eb.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9666455c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-64d1cc8f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-60406fa6.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-07959f97.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ca001b01.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-940db3dd.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8e615100.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-154e18ca.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ba61a6eb.jpg)

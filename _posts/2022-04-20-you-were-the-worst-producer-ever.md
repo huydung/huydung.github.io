@@ -22,4 +22,4 @@ And that is just one of many mistakes I made or saw in others when they transiti
 
 If you are aspiring to become a manager, or, more probably, being appointed as a manager thanks to an excellent track record of technical success - I want to help you.
 
-Read this post and more on my Typeshare Social Blog: https://lnkd.in/gsGWBD7f
+Read more posts like this on my blog: [huydung.com/blog/leadership](https://huydung.com/blog/leadership/)

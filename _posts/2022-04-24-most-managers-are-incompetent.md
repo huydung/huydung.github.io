@@ -25,4 +25,4 @@ I want to give them the best training and onboarding possible, so they can truly
 
 Are you also thinking about becoming a manager/leader? Maybe I can help you too. Stay in touch.
 
-Read this post and more on my Typeshare Social Blog: https://lnkd.in/gyuDErAn
+Read more posts like this on my blog: [huydung.com/blog/leadership](https://huydung.com/blog/leadership/)

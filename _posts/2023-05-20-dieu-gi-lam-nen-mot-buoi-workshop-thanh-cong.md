@@ -19,26 +19,26 @@ Với framework SOLID này, bạn có thể chỉ đích xác tại-sao một bu
 
 30% còn lại là về năng lực Delivery là chính, we will discuss it soon :)
 
-![](/assets/img/posts/hdlife/2026-12-23-bd0f20a1.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d01d5226.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b7e22203.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6fb42c82.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e9cc5925.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5e64caf3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b1a3cbc3.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5dd6df77.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5853ed1b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-519d5974.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d4f56802.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5f26de4b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5bcadd17.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-f5b51037.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-c7b597f1.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-dba1802b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2fb03851.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-44ed25d5.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-dcff1c4a.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-2a761111.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f4854b8f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-41b9f030.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-5432ad20.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-612713d3.jpg)

@@ -19,48 +19,48 @@ Fortunately, the book Scary Smart caught my attention few days ago, and for the 
 
 I choose hope.
 
-![](/assets/img/posts/hdlife/2026-12-23-09543252.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d48d86d6.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-423b4576.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d8cde85e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-747c1405.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-439a23b0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b487bdd6.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-0d910498.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d292a4e8.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-46cf404c.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-9c062543.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-559ae31e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b47b9e51.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-29b72795.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-d6ea9d5b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8930975b.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-191a0c29.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-9a04f5a0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0e69f701.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8cc9556d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-07c20c97.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ac014a88.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-0125bc2f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-bb0e47a1.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-6f6cb1ae.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5a67e799.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-6f0f39ad.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3a457119.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2137388f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3759739d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-c0d3f46b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-977bf11d.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-4d990151.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-93a662fe.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f2ee70a7.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-c410d46a.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-b64251b1.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3134e702.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-57088a76.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5295efb6.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-968e5576.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-5634c79e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-59751291.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-4d46285e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-f925fb82.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-6a8cee05.jpg)

@@ -16,26 +16,26 @@ Thiếu sự tin tưởng, thì làm gì còn "team", hay "đội ngũ". Hên th
 
 Vậy nên mới có cái bài này!
 
-![](/assets/img/posts/hdlife/2026-12-23-ce49ad48.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-fe5848ea.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-a90dfba3.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-93dadf4e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ee1e04f9.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-434276b0.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-ac724b66.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-c0306f9e.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-57f0c25f.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-8d957815.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-3a1230f2.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-ab0c13c4.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-2d3713b7.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-eb5002ca.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-6686196e.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-cd75c4a5.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-68d0549e.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-a704fff3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-eddbafb2.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-d6f894c3.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-e5f7112b.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-818df628.jpg)
 
-![](/assets/img/posts/hdlife/2026-12-23-8a6d9eb0.jpg)
+![](/assets/img/posts/hdlife/2026-12-23-3cbce227.jpg)
