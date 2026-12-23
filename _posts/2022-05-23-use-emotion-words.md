@@ -7,6 +7,8 @@ image: no
 hdlife_id: blg061c81
 ---
 
+![](/assets/img/posts/hdlife/2026-12-23-01a147af.jpg)
+
 Earlier this year, I learned that my biggest Saboteur is Hyper-Rational - with an *“Intense and exclusive focus on the rational processing of everything, including relationships. Can be perceived as cold, distant, and intellectually arrogant.”* In short, I am more of a Robot than a Human.
 
 That comes as a total shock to me. I thought I was good at Emotional Intelligence. But when I rationally (!) look at it - it makes sense.

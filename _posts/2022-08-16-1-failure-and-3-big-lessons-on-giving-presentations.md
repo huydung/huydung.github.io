@@ -6,6 +6,8 @@ date: 2022-08-16
 hdlife_id: blgc3a060
 ---
 
+![](/assets/img/posts/hdlife/2026-12-23-f846e867.jpg)
+
 In the summer of 2008, I had my biggest fail in a presentation.
 
 I was talking about Drupal 5 - a powerful framework for building web applications. I tested it out for a new freelance project and got excited right away. Within just 1 month of learning and with no real production experience, I proposed to organize a presentation about Drupal in hope of promoting it and recruiting more people to join my project.

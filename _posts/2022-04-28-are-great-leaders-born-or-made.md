@@ -7,6 +7,8 @@ date: 2022-04-28
 hdlife_id: blgd4464e
 ---
 
+![](/assets/img/posts/hdlife/2026-12-23-2a308923.jpg)
+
 An interesting debate happened in the Management and Leadership Learning Club in our studio today. One member mistakenly quoted "Great leaders aren't born, they are made". Some members are not convinced. "Yes, to become a leader, you can be trained. But to truly become a great leader, you need to be born with particular talents or traits" - they said.
 
 That got me to think a lot. Research some more. And even changed my mind. Here's my conclusion:
