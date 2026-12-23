@@ -7,13 +7,11 @@ tags: [yahoo360]
 hdlife_id: y3604fe880
 ---
 
-# Tại Hanoi Aptech, các buổi seminar được tổ chức định kỳ 2 tuần một lần với diễn giả là các giảng viên trong trường hoặc các khách mời từ các công ty phần mềm tên tuổi, đã trở thành một nét văn hóa. Đó là 1 cách thức hữu hiệu để giúp học viên có được cái nhìn nhiều chiều về nghề lập trình viên, tiếp cận với những công nghệ và kĩ năng mới. Nhưng riêng buổi hội thảo tuần này, diễn ra vào ngày 22/12, có những nét rất-đặc-biệt. Đây là lần đầu tiên tại Hanoi Aptech, 1 học viên đóng vai trò diễn giả! Và, với tất cả sự khiêm tốn của 1 người từng là cộng sản, tớ xin thông báo 1 cách cực kỳ hào hứng rằng: **đó là tớ**! Và, khi nhận thấy thông báo về buổi seminar không được post trong khu vực "Thông báo học viên" như thường lệ, mà đưa vào chuyên mục "Tin tức sự kiện", kèm theo title hướng đến tất cả đối tượng trong và ngoài trường, tớ lại thấy thêm điều đặc biệt nữa. Xin mời tất cả các bạn, nếu có thời gian và sự quan tâm nhất định tới chủ đề thú vị này, đến tham dự seminar nhé!
+Tại Hanoi Aptech, các buổi seminar được tổ chức định kỳ 2 tuần một lần với diễn giả là các giảng viên trong trường hoặc các khách mời từ các công ty phần mềm tên tuổi, đã trở thành một nét văn hóa. Đó là 1 cách thức hữu hiệu để giúp học viên có được cái nhìn nhiều chiều về nghề lập trình viên, tiếp cận với những công nghệ và kĩ năng mới. Nhưng riêng buổi hội thảo tuần này, diễn ra vào ngày 22/12, có những nét rất-đặc-biệt. Đây là lần đầu tiên tại Hanoi Aptech, 1 học viên đóng vai trò diễn giả! Và, với tất cả sự khiêm tốn của 1 người từng là cộng sản, tớ xin thông báo 1 cách cực kỳ hào hứng rằng: **đó là tớ**! Và, khi nhận thấy thông báo về buổi seminar không được post trong khu vực "Thông báo học viên" như thường lệ, mà đưa vào chuyên mục "Tin tức sự kiện", kèm theo title hướng đến tất cả đối tượng trong và ngoài trường, tớ lại thấy thêm điều đặc biệt nữa. Xin mời tất cả các bạn, nếu có thời gian và sự quan tâm nhất định tới chủ đề thú vị này, đến tham dự seminar nhé!
 
-#
+[original post](http://www.aptech.vn/news/tintucsukien/1164/)
 
-# original post(http://www.aptech.vn/news/tintucsukien/1164/)
-
-# Cùng Hanoi-Aptech xây dựng mạng xã hội cho học viên
+#### Cùng Hanoi-Aptech xây dựng mạng xã hội cho học viên
 
 Thursday, 20.12.2007, 03:44pm (GMT7)
 
