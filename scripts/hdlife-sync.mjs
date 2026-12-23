@@ -49,7 +49,7 @@ for (const p of posts) {
   if (handDates.has(p.date)) { skipped.push(p.date); continue } // ponytail: a hand-copied post that day = assume it's this one
   const lines = p.md.split('\n'), head = /^#+\s+(.*)/.exec(lines[0] ?? '')
   const title = head ? head[1].trim() : [...plain(lines.find(l => l.trim()) ?? '')].slice(0, 80).join('')
-  let body = (head ? lines.slice(1) : lines).join('\n').trim().replace(/\[\[(?:[^\]|]*\/)?([^\]|]+)\]\]/g, '$1')
+  let body = (head ? lines.slice(1) : lines).join('\n').trim().replace(/\[\[([^\]]+)\]\]\(/g, '[$1](').replace(/\[\[(?:[^\]|]*\/)?([^\]|]+)\]\]/g, '$1')
   const imgs = [...body.matchAll(/\]\((Attachments\/[^)\s]+)\)/g)].map(m => m[1])
   for (const src of imgs) {
     const name = src.split('/').pop(), dest = `${IMG}/${name}`

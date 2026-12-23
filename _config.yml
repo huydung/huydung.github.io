@@ -405,7 +405,7 @@ relative_links:
 
 titles_from_headings:
   strip_title:         true
-  collections:         true
+  collections:         false # posts carry their own title; true lets a heading at the top of the body replace it
 
 compress_html:
   comments:            ["<!--", "-->"]
