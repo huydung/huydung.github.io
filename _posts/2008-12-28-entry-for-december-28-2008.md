@@ -13,4 +13,4 @@ Việt Nam vô địch AFF Cup rồi. Xứng đáng. Điều quan trọng nhất
 
  Một cảnh quay tuyệt vời. Cho một chiến thắng lịch sử.
 
- link video(http://files.huydung.com/videos/play.php?video=affbestscene)
+ [link video](http://files.huydung.com/videos/play.php?video=affbestscene)

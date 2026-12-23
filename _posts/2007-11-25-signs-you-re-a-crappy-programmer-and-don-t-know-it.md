@@ -7,7 +7,7 @@ tags: [yahoo360]
 hdlife_id: y360ab5590
 ---
 
-# Damien Katz(http://digg.com/programming/12_Signs_You_re_a_Crappy_Programmer_and_don_t_know_it)
+# [Damien Katz](http://digg.com/programming/12_Signs_You_re_a_Crappy_Programmer_and_don_t_know_it)
 
 ###
 
