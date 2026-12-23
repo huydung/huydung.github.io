@@ -2,7 +2,7 @@
 layout: post
 title: "🌈 TẤT CẢ mọi người đều KHÁC NHAU về góc nhìn + tính cách + năng lực."
 date: 2023-08-12 12:42:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership]
 tags: [linkedin]
 hdlife_id: lib0c09f
 ---

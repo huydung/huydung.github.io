@@ -2,7 +2,7 @@
 layout: post
 title: "Drawing IS Thinking: 10 cách tư duy bằng hình ảnh"
 date: 2023-06-28 09:22:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, visual, skills]
 tags: [linkedin]
 hdlife_id: lide1ff4
 ---

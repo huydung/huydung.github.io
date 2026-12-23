@@ -2,7 +2,7 @@
 layout: post
 title: "Task, Operation hay Project?"
 date: 2025-01-07 15:06:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, pmp]
 tags: [linkedin]
 hdlife_id: libabbf0
 ---

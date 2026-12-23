@@ -2,7 +2,7 @@
 layout: post
 title: "PMI-PMOCP: sau 8 năm, tôi đã hiểu rõ vị trí công việc của chính mình"
 date: 2025-03-19 21:09:00 +0700
-categories: [vietnamese, leadership, pmp]
+categories: [vietnamese, pmp, career]
 tags: [linkedin]
 hdlife_id: libc3a59
 ---

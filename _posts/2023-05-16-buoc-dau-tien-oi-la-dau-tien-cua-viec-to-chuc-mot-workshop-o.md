@@ -2,7 +2,7 @@
 layout: post
 title: "Bước đầu-tiên ơi là đầu-tiên của việc tổ chức một workshop ở công ty?"
 date: 2023-05-16 11:00:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, peopledev]
 tags: [linkedin]
 hdlife_id: lief2898
 ---

@@ -2,7 +2,7 @@
 layout: post
 title: "Trách nhiệm là cái chi chi?"
 date: 2024-08-24 11:35:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership, parenting]
 tags: [linkedin]
 hdlife_id: lidf310d
 ---

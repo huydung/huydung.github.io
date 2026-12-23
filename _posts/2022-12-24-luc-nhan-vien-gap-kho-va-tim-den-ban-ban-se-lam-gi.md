@@ -2,7 +2,7 @@
 layout: post
 title: "Lúc nhân viên gặp khó và tìm đến bạn, bạn sẽ làm gì?"
 date: 2022-12-24 14:27:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership, peopledev]
 tags: [linkedin]
 hdlife_id: li7bb90d
 ---

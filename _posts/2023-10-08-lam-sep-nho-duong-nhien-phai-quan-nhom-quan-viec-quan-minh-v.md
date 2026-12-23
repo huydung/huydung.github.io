@@ -2,7 +2,7 @@
 layout: post
 title: "Làm sếp nhỏ, đương-nhiên phải Quản nhóm, Quản việc, Quản mình. Vậy đủ chưa? Còn thiếu, còn thiếu!"
 date: 2023-10-08 10:28:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership]
 tags: [linkedin]
 hdlife_id: li31adeb
 ---

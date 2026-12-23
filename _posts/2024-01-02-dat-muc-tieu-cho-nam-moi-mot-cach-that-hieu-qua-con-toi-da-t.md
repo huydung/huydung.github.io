@@ -2,7 +2,7 @@
 layout: post
 title: "Đặt mục-tiêu cho năm mới một cách thật hiệu-quả? Con tôi đã thử, còn bạn thì sao? 👇👇"
 date: 2024-01-02 09:36:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, parenting, skills]
 tags: [linkedin]
 hdlife_id: lid72b7c
 ---

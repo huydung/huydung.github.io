@@ -2,7 +2,7 @@
 layout: post
 title: "Bạn sẽ \"dạy\" điều gì cho Sergey Brin cofounder Google, hay cho Huy Dũng, hay cho đồng nghiệp?"
 date: 2023-05-15 13:07:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, peopledev]
 tags: [linkedin]
 hdlife_id: li20e011
 ---

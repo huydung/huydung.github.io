@@ -2,7 +2,7 @@
 layout: post
 title: "Học hỏi từ chính những người ta ghét nhất"
 date: 2023-06-24 08:48:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, life, skills]
 tags: [linkedin]
 hdlife_id: li6d374c
 ---

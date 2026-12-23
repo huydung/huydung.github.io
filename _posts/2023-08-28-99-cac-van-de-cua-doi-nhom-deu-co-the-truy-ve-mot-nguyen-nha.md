@@ -2,7 +2,7 @@
 layout: post
 title: "99% các vấn đề của đội nhóm đều có thể truy về một nguyên nhân: Giao tiếp kém - Bad communication."
 date: 2023-08-28 09:55:00 +0700
-categories: [vietnamese, skills]
+categories: [vietnamese, leadership, skills]
 tags: [linkedin]
 hdlife_id: li484d60
 ---

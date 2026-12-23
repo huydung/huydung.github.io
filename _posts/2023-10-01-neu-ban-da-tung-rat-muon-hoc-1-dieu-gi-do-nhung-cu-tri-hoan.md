@@ -2,7 +2,7 @@
 layout: post
 title: "Nếu bạn đã từng rất-muốn học 1 điều gì đó, nhưng cứ trì hoãn, loay hoay hoài..."
 date: 2023-10-01 09:16:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership, peopledev]
 tags: [linkedin]
 hdlife_id: li6441f3
 ---

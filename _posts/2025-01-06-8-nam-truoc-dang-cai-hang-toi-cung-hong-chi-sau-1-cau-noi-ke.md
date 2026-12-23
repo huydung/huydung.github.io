@@ -2,7 +2,7 @@
 layout: post
 title: "8 năm trước, đang cãi hăng, tôi cứng họng chỉ sau 1 câu nói ( kèm cái nhìn khiêu khích) của sếp cũ 😤:"
 date: 2025-01-06 15:44:00 +0700
-categories: [vietnamese, leadership, pmp]
+categories: [vietnamese, pmp, leadership]
 tags: [linkedin]
 hdlife_id: li9f5d5b
 ---

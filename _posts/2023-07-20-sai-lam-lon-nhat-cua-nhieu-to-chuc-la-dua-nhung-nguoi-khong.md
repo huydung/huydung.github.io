@@ -2,7 +2,7 @@
 layout: post
 title: "Sai lầm lớn nhất của nhiều tổ chức là đưa những người không thích, không hợp làm sếp, lên làm sếp."
 date: 2023-07-20 17:22:00 +0700
-categories: [vietnamese, leadership]
+categories: [vietnamese, leadership, peopledev]
 tags: [linkedin]
 hdlife_id: li972707
 ---

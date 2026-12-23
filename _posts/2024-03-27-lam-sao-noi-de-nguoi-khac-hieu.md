@@ -2,7 +2,7 @@
 layout: post
 title: "Làm sao nói để người khác hiểu?"
 date: 2024-03-27 20:46:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, skills]
 tags: [linkedin]
 hdlife_id: lie53b52
 ---
