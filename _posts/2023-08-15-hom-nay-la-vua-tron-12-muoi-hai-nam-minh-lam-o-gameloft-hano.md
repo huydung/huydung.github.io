@@ -2,7 +2,7 @@
 layout: post
 title: "Hôm nay là vừa tròn 12 (mười-hai) năm mình làm ở Gameloft Hanoi."
 date: 2023-08-15 23:41:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, career, life]
 tags: [linkedin]
 hdlife_id: li4def8d
 ---

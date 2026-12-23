@@ -2,7 +2,7 @@
 layout: post
 title: "“Ồ, sao họ lại nghĩ vậy?”: tò mò trước một ý kiến trái chiều"
 date: 2023-07-08 18:37:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, skills]
 tags: [linkedin]
 hdlife_id: lia74878
 ---

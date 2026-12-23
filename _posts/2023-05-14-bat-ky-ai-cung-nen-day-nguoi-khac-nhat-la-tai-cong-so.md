@@ -2,7 +2,7 @@
 layout: post
 title: "Bất kỳ ai cũng nên “dạy” người khác, nhất là tại công sở"
 date: 2023-05-14 18:56:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, peopledev]
 tags: [linkedin]
 hdlife_id: li250876
 ---

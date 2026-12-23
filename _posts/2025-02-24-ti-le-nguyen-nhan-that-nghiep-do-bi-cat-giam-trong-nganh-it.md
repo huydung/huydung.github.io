@@ -2,7 +2,7 @@
 layout: post
 title: "Tỉ lệ nguyên nhân thất nghiệp do bị-cắt-giảm trong ngành IT đã tăng từ 15% (2023) lên đến 40.5% (2024)."
 date: 2025-02-24 22:08:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, career]
 tags: [linkedin]
 hdlife_id: lif1f1c2
 ---

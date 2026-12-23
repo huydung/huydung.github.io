@@ -2,7 +2,7 @@
 layout: post
 title: "🤔 Sai lầm lớn nhất của trainer không chuyên khi làm workshop:"
 date: 2023-05-18 15:04:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, peopledev]
 tags: [linkedin]
 hdlife_id: lia87ca5
 ---

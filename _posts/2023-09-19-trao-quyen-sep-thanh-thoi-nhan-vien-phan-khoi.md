@@ -2,7 +2,7 @@
 layout: post
 title: "Trao quyền: sếp thảnh thơi, nhân viên phấn khởi"
 date: 2023-09-19 18:46:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership]
 tags: [linkedin]
 hdlife_id: lib46573
 ---

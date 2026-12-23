@@ -2,7 +2,7 @@
 layout: post
 title: "Decision Making Matrix: công cụ ra quyết định đã theo mình 16 năm"
 date: 2023-09-16 18:03:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, leadership, skills]
 tags: [linkedin]
 hdlife_id: lic2d413
 ---

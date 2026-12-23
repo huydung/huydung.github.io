@@ -2,7 +2,7 @@
 layout: post
 title: "ĐIỀU GÌ LÀM NÊN MỘT BUỔI WORKSHOP THÀNH CÔNG? 🤔"
 date: 2023-05-20 18:31:00 +0700
-categories: [vietnamese, skills]
+categories: [vietnamese, peopledev, skills]
 tags: [linkedin]
 hdlife_id: lie89e48
 ---
