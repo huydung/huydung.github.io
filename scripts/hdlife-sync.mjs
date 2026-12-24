@@ -74,7 +74,7 @@ for (const p of posts) {
     body = body.split(`](${src})`).join(`](/${dest})`)
   }
   const src = (p.published ?? '').split(',').filter(x => x && x !== 'huydungcom' && x !== 'web')
-  if (src.includes('linkedin')) for (const [run] of [...body.matchAll(/(?:^!\[[^\]]*\]\(\/assets\/[^)\s]+\)[ \t]*(?:\n+|$(?![\s\S]))){3,}/gm)]) body = body.replace(run, await slides(run))
+  if (src.includes('linkedin') || src.includes('facebook')) for (const [run] of [...body.matchAll(/(?:^!\[[^\]]*\]\(\/assets\/[^)\s]+\)[ \t]*(?:\n+|$(?![\s\S]))){3,}/gm)]) body = body.replace(run, await slides(run))
   const raw = /{[{%]/.test(body)
   if (raw) body = `{% raw %}\n${body}\n{% endraw %}`
   body = body.replace(/^<?https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]+)>?$/gm, // a video link on its own line plays inline
