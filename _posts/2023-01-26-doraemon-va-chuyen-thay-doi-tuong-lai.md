@@ -2,7 +2,7 @@
 layout: post
 title: "Doraemon và chuyện thay đổi tương lai"
 date: 2023-01-26 12:53:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, parenting]
 tags: [facebook]
 hdlife_id: fb0b6beb
 ---

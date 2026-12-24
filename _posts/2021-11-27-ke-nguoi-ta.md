@@ -2,7 +2,7 @@
 layout: post
 title: "Kệ người ta"
 date: 2021-11-27 16:29:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, parenting]
 tags: [facebook]
 hdlife_id: fb0cb9f0
 ---
