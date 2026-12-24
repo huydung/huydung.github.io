@@ -66,6 +66,8 @@ for (const p of posts) {
   const lines = p.md.split('\n'), head = /^#+\s+(.*)/.exec(lines[0] ?? '')
   const title = head ? head[1].trim() : [...plain(lines.find(l => l.trim()) ?? '')].slice(0, 80).join('')
   let body = (head ? lines.slice(1) : lines).join('\n').trim().replace(/\[\[([^\]]+)\]\]\(/g, '[$1](').replace(/\[\[(?:[^\]|]*\/)?([^\]|]+)\]\]/g, '$1')
+  // A photo whose alt text is "private" stays in hdlife only, with the 🎬 line above it when it is a video still.
+  body = body.replace(/(?:^🎬 Video\s*\n+)?!\[private\]\([^)]*\)\s*/gmu, '').trim()
   const imgs = [...body.matchAll(/\]\((Attachments\/[^)\s]+)\)/g)].map(m => m[1])
   for (const src of imgs) {
     const name = src.split('/').pop(), dest = `${IMG}/${name}`
@@ -81,7 +83,7 @@ for (const p of posts) {
     (_, id) => (raw ? '{% endraw %}' : '') + `{% include youtube.html id="${id}" %}` + (raw ? '{% raw %}' : ''))
   const cats = src.includes('yahoo360') ? ['yahoo360'] // the 2006-2009 diary blog keeps its own shelf
     : [VI.test(title + body) ? 'vietnamese' : 'english', ...topics(title, body)]
-  cats.push(...p.refs.map(r => r.split('/').pop().toLowerCase()).filter(c => featured.includes(c)))
+  cats.push(...p.refs.map(r => slugify(r.split('/').pop())).filter(c => featured.includes(c)))
   const tags = [...src, ...(/^(daily ?drawing|dd#|sn#)/i.test(title) ? ['daily-drawing', 'sketchnote'] : [])]
   const time = /T(\d\d:\d\d)(.*)$/.exec(p.created)
   const fm = ['---', 'layout: post', `title: ${JSON.stringify(title)}`, `date: ${p.date}${time ? ` ${time[1]}:00 ${time[2].replace(':', '')}` : ''}`,
