@@ -2,7 +2,7 @@
 layout: post
 title: "Tấm vé concert Chông Gai và “luật hấp dẫn”"
 date: 2024-11-23 18:42:00 +0700
-categories: [vietnamese, pmp]
+categories: [vietnamese, life]
 tags: [facebook]
 hdlife_id: fb8bee00
 ---

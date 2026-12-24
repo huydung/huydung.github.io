@@ -2,7 +2,7 @@
 layout: post
 title: "Mẹo “tăng động lực làm bài” bất ngờ của anh cu lớp 6"
 date: 2026-11-19 19:17:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, parenting]
 tags: [facebook]
 hdlife_id: fb688a16
 ---

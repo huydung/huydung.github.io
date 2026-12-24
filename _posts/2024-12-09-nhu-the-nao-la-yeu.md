@@ -2,7 +2,7 @@
 layout: post
 title: "Như thế nào là “yêu”?"
 date: 2024-12-09 17:17:00 +0700
-categories: [vietnamese, life]
+categories: [vietnamese, parenting]
 tags: [facebook]
 hdlife_id: fb6980a3
 ---
