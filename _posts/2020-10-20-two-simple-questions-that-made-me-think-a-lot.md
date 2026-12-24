@@ -11,7 +11,7 @@ Two simple questions I faced today that made me think a lot. Each question also 
 
 
 
-\> What do you consider to be your greatest achievement so far? Why?
+> What do you consider to be your greatest achievement so far? Why?
 
 ---
 
@@ -21,7 +21,7 @@ This is my most sincere, voluntarily "work" with the biggest potential impact.
 
 
 
-\> If you could ask anyone for professional advice, who would you choose and what would you ask? Why?
+> If you could ask anyone for professional advice, who would you choose and what would you ask? Why?
 
 ---
 
