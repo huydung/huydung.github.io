@@ -23,3 +23,5 @@ Bù lại, cái hay là chỉ cần có cái 3H và 3T đó - ham học hỏi, t
 https://www.gameloft.com/central/humans-behind-the-game/huy-dung-nguyen-production-manager/
 
 📍 Gameloft HAN Studio
+
+Join đê https://jobs.smartrecruiters.com/Gameloft/743999783870433-blockchain-engineer-nft-developer-

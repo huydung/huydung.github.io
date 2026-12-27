@@ -40,6 +40,10 @@ P/S: Chuyện này đúng với tất-cả các mối quan hệ nhé. Chồng mu
 
 Cách nói sao cho tốt thì lại cứ từ từ, mấy nữa mình chia sẻ thêm.
 
+Cái bài viral:
+- https://www.facebook.com/hashtagdawnn/posts/2413605972273506/
+- https://www.facebook.com/Skybooks.vn/posts/pfbid0hosEQF5RcKxy4ZeRFZSuiyF4GapXxQRoxzBf8PzDRXVdM6J264HZTjfUuJhxxSW1l
+
 ![](/assets/img/posts/hdlife/2026-12-24-0371957c.jpg)
 
 ![](/assets/img/posts/hdlife/2026-12-24-0534e9db.jpg)

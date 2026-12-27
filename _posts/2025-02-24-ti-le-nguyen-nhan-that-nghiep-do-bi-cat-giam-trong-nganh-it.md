@@ -59,4 +59,6 @@ Nếu bạn làm trong ngành IT, (hoặc có người thân trong ngành) hãy 
 
 #ITViecSalaryReport #ITViecWritingChallenge
 
+Báo cáo năm 2024-2025 ở đây nha các bạn: https://itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam. Cực kỳ recommend tải luôn cả các năm trước để có thể so sánh ở những điểm bạn quan tâm 🙂
+
 ![](/assets/img/posts/hdlife/2026-12-23-3e0471bc.jpg)

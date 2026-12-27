@@ -24,4 +24,6 @@ Tức là cơ bản là, nghĩ rộng ra, dài hơi hơn, và làm từng việc
 
 À và, một điều nhỏ nhỏ nhưng rất hay bạn có thể làm cuối tuần sau là tham dự triển lãm về Sống Xanh, Làm Xanh này của RMIT, đường dẫn dưới còm ha :D
 
+Tìm hiểu thêm và đăng ký nhá: https://alumninetwork.rmit.edu.vn/act-green/
+
 ![](/assets/img/posts/hdlife/2026-12-24-4ac37d98.jpg)

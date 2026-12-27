@@ -32,4 +32,6 @@ Và đặc biệt, một lợi thế siêu to khổng lồ, giờ đây kể c�
 
 Hẹn gặp bạn ở video sau, chúng ta sẽ cùng điểm qua những mô hình tư duy bằng hình ảnh phổ biến nhất. Nhớ Subscribe kênh Bố Dũng TV trên Diu Túp để đón xem nhé.
 
+Ai có lòng thì ủng hộ cho 1 like 1 sub với ạ: https://youtu.be/bGP5WXucybo
+
 ![](/assets/img/posts/hdlife/2026-12-24-bec77d32.jpg)

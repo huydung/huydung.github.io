@@ -45,6 +45,8 @@ Rồi đầu tư để từ đó phát triển phiên bản game chỉn chu th�
 
 Với điều kiện là phải lọ mọ ngồi mà làm, thay vì dành thời gian đấy xem content rác. Cách làm có trong link dưới comment.
 
+Guide Tiếng Anh nha: https://huydung.com/static/ai-game-proto.html
+
 
 <div class="slides" style="--ratio:2.052" role="group" aria-label="Slides"><div class="slides-track" tabindex="0"><img src="/assets/img/posts/hdlife/2026-12-24-7ef56e58.jpg" alt="Slide 1 of 5" width="1231" height="600"><img src="/assets/img/posts/hdlife/2026-12-24-1e1fa084.jpg" alt="Slide 2 of 5" width="843" height="785" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-24-87201a48.jpg" alt="Slide 3 of 5" width="1171" height="600" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-24-589c882e.jpg" alt="Slide 4 of 5" width="1077" height="600" loading="lazy"><img src="/assets/img/posts/hdlife/2026-12-24-3b15f0d6.jpg" alt="Slide 5 of 5" width="1068" height="600" loading="lazy"></div><div class="slides-bar"><button type="button" data-slide="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 5</span><button type="button" data-slide="1" aria-label="Next slide">›</button></div></div>
 

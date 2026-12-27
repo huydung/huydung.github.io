@@ -45,4 +45,6 @@ Mà thực ra, điều ấy không quan trọng.
 
 Phấn khích đấy 😃
 
+cái này gần như bắt buộc phải học https://www.pmi.org/shop/p-/elearning/pmi-authorized-pmi-pmocp-exam-prep-course/el175 nhé vì a chưa thấy khóa nào khác qualify 10PDUs để thi
+
 ![](/assets/img/posts/hdlife/2026-12-23-4c71c95f.jpg)

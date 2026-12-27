@@ -80,3 +80,5 @@ Lúc này, việc thăng-tiến là 1 bước rất tự-nhiên để đạt đ�
 Bạn nghĩ sao về những điều trên?
 
 Đến cuối cùng, quyết định "có nên thay đổi hay không" là của chính bạn, ha. Hy vọng tôi đã cung cấp thêm được 1 vài góc nhìn hữu ích 🙂
+
+Đọc full ạ: https://bodungtv.notion.site/Tham-v-ng-th-ng-ti-n-ff559c62c55a469fa688b90f1d04bb85
